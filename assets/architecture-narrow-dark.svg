@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 584" width="380" height="584" role="img" aria-labelledby="t d">
+<title id="t">An architecture built from my skills</title>
+<desc id="d">A request passes an API gateway, a Java back-end and an agent orchestrator. Retrieval adds context, the first model times out, a fallback model answers, and the answer returns to the client.</desc>
+<defs><marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#4a525c"/></marker></defs>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif;font-size:12px;fill:#9198a1}
+.title{font-size:14px;font-weight:600;fill:#f0f6fc}
+.box{fill:#151b23;stroke:#4a525c}
+.edge{fill:none;stroke:#4a525c;stroke-width:1.5}
+.dashed{stroke-dasharray:4 4}
+.step{font-weight:600;fill:#ff9a5c}
+.story{font-size:15px;fill:#f0f6fc}
+.hop{fill:none;stroke:#ff9a5c;stroke-width:4;stroke-linecap:round;stroke-dasharray:30 300;opacity:0}
+.glow{fill:#ff9a5c;fill-opacity:.1;stroke:#ff9a5c;stroke-width:2;opacity:0}
+.failed{fill:#ff7b72;stroke:#ff7b72;stroke-dasharray:5 4}
+.caption{opacity:0}
+#still{opacity:1}
+@media (prefers-reduced-motion:no-preference){#still{display:none}
+@keyframes h00{0%,0.00%{opacity:0;stroke-dashoffset:30}0.01%{opacity:1;stroke-dashoffset:30}5.00%{opacity:1;stroke-dashoffset:-100}5.01%,100%{opacity:0;stroke-dashoffset:-100}}
+#h00{animation:h00 17.6s linear infinite}
+@keyframes n0{0%,5.00%{opacity:0}5.80%,11.70%{opacity:1}12.50%,100%{opacity:0}}
+#n0{animation:n0 17.6s ease-out infinite}
+@keyframes s0{0%{opacity:0}0.80%,11.70%{opacity:1}12.50%,100%{opacity:0}}
+#s0{animation:s0 17.6s ease-out infinite}
+@keyframes h10{0%,12.50%{opacity:0;stroke-dashoffset:30}12.51%{opacity:1;stroke-dashoffset:30}17.50%{opacity:1;stroke-dashoffset:-100}17.51%,100%{opacity:0;stroke-dashoffset:-100}}
+#h10{animation:h10 17.6s linear infinite}
+@keyframes n1{0%,17.50%{opacity:0}18.30%,24.20%{opacity:1}25.00%,100%{opacity:0}}
+#n1{animation:n1 17.6s ease-out infinite}
+@keyframes s1{0%,12.50%{opacity:0}13.30%,24.20%{opacity:1}25.00%,100%{opacity:0}}
+#s1{animation:s1 17.6s ease-out infinite}
+@keyframes h20{0%,25.00%{opacity:0;stroke-dashoffset:30}25.01%{opacity:1;stroke-dashoffset:30}30.00%{opacity:1;stroke-dashoffset:-100}30.01%,100%{opacity:0;stroke-dashoffset:-100}}
+#h20{animation:h20 17.6s linear infinite}
+@keyframes n2{0%,30.00%{opacity:0}30.80%,36.70%{opacity:1}37.50%,100%{opacity:0}}
+#n2{animation:n2 17.6s ease-out infinite}
+@keyframes s2{0%,25.00%{opacity:0}25.80%,36.70%{opacity:1}37.50%,100%{opacity:0}}
+#s2{animation:s2 17.6s ease-out infinite}
+@keyframes h30{0%,37.50%{opacity:0;stroke-dashoffset:30}37.51%{opacity:1;stroke-dashoffset:30}42.50%{opacity:1;stroke-dashoffset:-100}42.51%,100%{opacity:0;stroke-dashoffset:-100}}
+#h30{animation:h30 17.6s linear infinite}
+@keyframes n3{0%,42.50%{opacity:0}43.30%,49.20%{opacity:1}50.00%,100%{opacity:0}}
+#n3{animation:n3 17.6s ease-out infinite}
+@keyframes s3{0%,37.50%{opacity:0}38.30%,49.20%{opacity:1}50.00%,100%{opacity:0}}
+#s3{animation:s3 17.6s ease-out infinite}
+@keyframes h40{0%,50.00%{opacity:0;stroke-dashoffset:30}50.01%{opacity:1;stroke-dashoffset:30}52.50%{opacity:1;stroke-dashoffset:-100}52.51%,100%{opacity:0;stroke-dashoffset:-100}}
+#h40{animation:h40 17.6s linear infinite}
+@keyframes h41{0%,52.50%{opacity:0;stroke-dashoffset:-100}52.51%{opacity:1;stroke-dashoffset:-100}55.00%{opacity:1;stroke-dashoffset:30}55.01%,100%{opacity:0;stroke-dashoffset:30}}
+#h41{animation:h41 17.6s linear infinite}
+@keyframes n4{0%,52.50%{opacity:0}53.30%,61.70%{opacity:1}62.50%,100%{opacity:0}}
+#n4{animation:n4 17.6s ease-out infinite}
+@keyframes s4{0%,50.00%{opacity:0}50.80%,61.70%{opacity:1}62.50%,100%{opacity:0}}
+#s4{animation:s4 17.6s ease-out infinite}
+@keyframes h50{0%,62.50%{opacity:0;stroke-dashoffset:30}62.51%{opacity:1;stroke-dashoffset:30}67.50%{opacity:1;stroke-dashoffset:-100}67.51%,100%{opacity:0;stroke-dashoffset:-100}}
+#h50{animation:h50 17.6s linear infinite}
+@keyframes n5{0%,67.50%{opacity:0}68.30%,74.20%{opacity:1}75.00%,100%{opacity:0}}
+#n5{animation:n5 17.6s ease-out infinite}
+@keyframes s5{0%,62.50%{opacity:0}63.30%,74.20%{opacity:1}75.00%,100%{opacity:0}}
+#s5{animation:s5 17.6s ease-out infinite}
+@keyframes h60{0%,75.00%{opacity:0;stroke-dashoffset:30}75.01%{opacity:1;stroke-dashoffset:30}80.00%{opacity:1;stroke-dashoffset:-100}80.01%,100%{opacity:0;stroke-dashoffset:-100}}
+#h60{animation:h60 17.6s linear infinite}
+@keyframes n6{0%,80.00%{opacity:0}80.80%,86.70%{opacity:1}87.50%,100%{opacity:0}}
+#n6{animation:n6 17.6s ease-out infinite}
+@keyframes s6{0%,75.00%{opacity:0}75.80%,86.70%{opacity:1}87.50%,100%{opacity:0}}
+#s6{animation:s6 17.6s ease-out infinite}
+@keyframes h70{0%,87.50%{opacity:0;stroke-dashoffset:-100}87.51%{opacity:1;stroke-dashoffset:-100}89.69%{opacity:1;stroke-dashoffset:30}89.70%,100%{opacity:0;stroke-dashoffset:30}}
+#h70{animation:h70 17.6s linear infinite}
+@keyframes h71{0%,89.69%{opacity:0;stroke-dashoffset:-100}89.70%{opacity:1;stroke-dashoffset:-100}91.88%{opacity:1;stroke-dashoffset:30}91.89%,100%{opacity:0;stroke-dashoffset:30}}
+#h71{animation:h71 17.6s linear infinite}
+@keyframes h72{0%,91.88%{opacity:0;stroke-dashoffset:-100}91.89%{opacity:1;stroke-dashoffset:-100}94.06%{opacity:1;stroke-dashoffset:30}94.07%,100%{opacity:0;stroke-dashoffset:30}}
+#h72{animation:h72 17.6s linear infinite}
+@keyframes h73{0%,94.06%{opacity:0;stroke-dashoffset:-100}94.07%{opacity:1;stroke-dashoffset:-100}96.25%{opacity:1;stroke-dashoffset:30}96.26%,100%{opacity:0;stroke-dashoffset:30}}
+#h73{animation:h73 17.6s linear infinite}
+@keyframes n7{0%,96.25%{opacity:0}97.05%,99.20%{opacity:1}100%{opacity:0}}
+#n7{animation:n7 17.6s ease-out infinite}
+@keyframes s7{0%,87.50%{opacity:0}88.30%,99.20%{opacity:1}100%{opacity:0}}
+#s7{animation:s7 17.6s ease-out infinite}
+}
+</style>
+<rect class="box" x="1" y="1" width="378" height="62" rx="8"/>
+<text class="title" x="190" y="25" text-anchor="middle">Delivery</text>
+<text x="48.3" y="48" text-anchor="middle">OpenAPI</text>
+<text x="142.8" y="48" text-anchor="middle">TDD, BDD</text>
+<path class="edge" d="M88.5 44h14" marker-end="url(#arrow)"/>
+<text x="237.3" y="48" text-anchor="middle">CI</text>
+<path class="edge" d="M183.0 44h14" marker-end="url(#arrow)"/>
+<text x="331.8" y="48" text-anchor="middle">ArgoCD</text>
+<path class="edge" d="M277.5 44h14" marker-end="url(#arrow)"/>
+<rect class="box" x="1" y="521" width="378" height="62" rx="8"/>
+<text class="title" x="190" y="545" text-anchor="middle">Platform</text>
+<text x="48.3" y="568" text-anchor="middle">Kubernetes</text>
+<text x="142.8" y="568" text-anchor="middle">Terraform</text>
+<text x="237.3" y="568" text-anchor="middle">AWS</text>
+<text x="331.8" y="568" text-anchor="middle">Azure</text>
+<path class="edge" d="M94 142V172" marker-end="url(#arrow)"/>
+<path class="edge" d="M94 228V258" marker-end="url(#arrow)"/>
+<path class="edge" d="M94 314V344" marker-end="url(#arrow)"/>
+<path class="edge" d="M187 286H223" marker-end="url(#arrow)"/>
+<path class="edge" d="M187 372H223" marker-end="url(#arrow)"/>
+<path class="edge" d="M70 400V432" marker-end="url(#arrow)"/>
+<path class="edge" d="M150 400V408Q150 416 158 416H291Q299 416 299 424V432" marker-end="url(#arrow)"/>
+<rect class="box" x="1" y="86" width="186" height="56" rx="8"/>
+<text class="title" x="94" y="110" text-anchor="middle">Client</text>
+<text x="94" y="129" text-anchor="middle">Web · mobile</text>
+<rect class="box" x="1" y="172" width="186" height="56" rx="8"/>
+<text class="title" x="94" y="196" text-anchor="middle">API gateway</text>
+<text x="94" y="215" text-anchor="middle">APISIX · Keycloak</text>
+<rect class="box" x="1" y="258" width="186" height="56" rx="8"/>
+<text class="title" x="94" y="282" text-anchor="middle">Java back-end</text>
+<text x="94" y="301" text-anchor="middle">Java 21 · Spring Boot</text>
+<rect class="box" x="1" y="344" width="186" height="56" rx="8"/>
+<text class="title" x="94" y="368" text-anchor="middle">Agent orchestrator</text>
+<text x="94" y="387" text-anchor="middle">Spring AI · LangChain4j</text>
+<rect class="box" x="223" y="258" width="156" height="56" rx="8"/>
+<text class="title" x="301" y="282" text-anchor="middle">Events and data</text>
+<text x="301" y="301" text-anchor="middle">Axon · PostgreSQL</text>
+<rect class="box" x="223" y="344" width="156" height="56" rx="8"/>
+<text class="title" x="301" y="368" text-anchor="middle">Retrieval (RAG)</text>
+<text x="301" y="387" text-anchor="middle">Vector search</text>
+<rect class="box" x="1" y="432" width="160" height="56" rx="8"/>
+<text class="title" x="81" y="456" text-anchor="middle">First model</text>
+<text x="81" y="475" text-anchor="middle">Called first</text>
+<rect class="box" x="219" y="432" width="160" height="56" rx="8"/>
+<text class="title" x="299" y="456" text-anchor="middle">Fallback model</text>
+<text x="299" y="475" text-anchor="middle">Takes over</text>
+<g id="still" class="caption"><text class="step" x="223" y="104">One request, end to end</text><text class="story" x="223" y="128">From the gateway to</text><text class="story" x="223" y="149">the model, and</text><text class="story" x="223" y="170">back.</text></g>
+<path id="h00" class="hop" pathLength="100" d="M94 142V172"/>
+<rect id="n0" class="glow" x="1" y="172" width="186" height="56" rx="8"/>
+<g id="s0" class="caption"><text class="step" x="223" y="104">Step 1 of 8</text><text class="story" x="223" y="128">The gateway checks</text><text class="story" x="223" y="149">who is calling.</text></g>
+<path id="h10" class="hop" pathLength="100" d="M94 228V258"/>
+<rect id="n1" class="glow" x="1" y="258" width="186" height="56" rx="8"/>
+<g id="s1" class="caption"><text class="step" x="223" y="104">Step 2 of 8</text><text class="story" x="223" y="128">The Java back-end</text><text class="story" x="223" y="149">applies the</text><text class="story" x="223" y="170">business rules.</text></g>
+<path id="h20" class="hop" pathLength="100" d="M187 286H223"/>
+<rect id="n2" class="glow" x="223" y="258" width="156" height="56" rx="8"/>
+<g id="s2" class="caption"><text class="step" x="223" y="104">Step 3 of 8</text><text class="story" x="223" y="128">Each change is</text><text class="story" x="223" y="149">recorded as an</text><text class="story" x="223" y="170">event.</text></g>
+<path id="h30" class="hop" pathLength="100" d="M94 314V344"/>
+<rect id="n3" class="glow" x="1" y="344" width="186" height="56" rx="8"/>
+<g id="s3" class="caption"><text class="step" x="223" y="104">Step 4 of 8</text><text class="story" x="223" y="128">The orchestrator</text><text class="story" x="223" y="149">hands the task to</text><text class="story" x="223" y="170">its agents.</text></g>
+<path id="h40" class="hop" pathLength="100" d="M187 372H223"/>
+<path id="h41" class="hop" pathLength="100" d="M187 372H223"/>
+<rect id="n4" class="glow" x="223" y="344" width="156" height="56" rx="8"/>
+<g id="s4" class="caption"><text class="step" x="223" y="104">Step 5 of 8</text><text class="story" x="223" y="128">Retrieval adds the</text><text class="story" x="223" y="149">right internal</text><text class="story" x="223" y="170">documents.</text></g>
+<path id="h50" class="hop" pathLength="100" d="M70 400V432"/>
+<rect id="n5" class="glow failed" x="1" y="432" width="160" height="56" rx="8"/>
+<g id="s5" class="caption"><text class="step" x="223" y="104">Step 6 of 8</text><text class="story" x="223" y="128">The first model</text><text class="story" x="223" y="149">times out.</text></g>
+<path id="h60" class="hop" pathLength="100" d="M150 400V408Q150 416 158 416H291Q299 416 299 424V432"/>
+<rect id="n6" class="glow" x="219" y="432" width="160" height="56" rx="8"/>
+<g id="s6" class="caption"><text class="step" x="223" y="104">Step 7 of 8</text><text class="story" x="223" y="128">The fallback model</text><text class="story" x="223" y="149">takes over and</text><text class="story" x="223" y="170">answers.</text></g>
+<path id="h70" class="hop" pathLength="100" d="M150 400V408Q150 416 158 416H291Q299 416 299 424V432"/>
+<path id="h71" class="hop" pathLength="100" d="M94 314V344"/>
+<path id="h72" class="hop" pathLength="100" d="M94 228V258"/>
+<path id="h73" class="hop" pathLength="100" d="M94 142V172"/>
+<rect id="n7" class="glow" x="1" y="86" width="186" height="56" rx="8"/>
+<g id="s7" class="caption"><text class="step" x="223" y="104">Step 8 of 8</text><text class="story" x="223" y="128">The answer returns</text><text class="story" x="223" y="149">to the client.</text></g>
+</svg>
