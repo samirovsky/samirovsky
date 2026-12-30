@@ -66,6 +66,13 @@ class GenerateProfileTest {
     }
 
     @Test
+    void figures_keep_their_order_in_right_to_left_languages() {
+        String impact = FILES.read(ProfilePaths.diagram(View.IMPACT, Language.AR, Format.WIDE, Theme.LIGHT));
+
+        assertThat(impact).contains("\u2066&gt;90%\u2069");
+    }
+
+    @Test
     void every_button_and_image_leads_to_a_generated_file() {
         assertThat(filesEndingWith(".md")).allSatisfy((path, page) -> {
             String base = path.equals(ProfilePaths.README) ? "" : "../../";

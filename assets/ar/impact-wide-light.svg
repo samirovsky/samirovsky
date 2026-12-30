@@ -90,7 +90,7 @@ text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans','PingFa
 <rect id="mark-productivity-3" class="mark" x="76.0" y="94.0" width="56.0" height="28.0" rx="6"/>
 <rect class="slot" x="76.0" y="62.0" width="56.0" height="28.0" rx="6"/>
 <rect id="mark-productivity-4" class="mark" x="76.0" y="62.0" width="56.0" height="28.0" rx="6"/>
-<text class="figure" transform="matrix(-1 0 0 1 4.0 44.0)" dy="0.00em" text-anchor="start">~5×</text>
+<text class="figure" transform="matrix(-1 0 0 1 4.0 44.0)" dy="0.00em" text-anchor="start">⁦~5×⁩</text>
 <text class="gain" transform="matrix(-1 0 0 1 4.0 252.0)" dy="0.00em" text-anchor="start">ADP</text>
 <text class="body" transform="matrix(-1 0 0 1 4.0 274.0)" dy="0.00em" text-anchor="start">إنتاجية الفريق</text>
 <text class="body" transform="matrix(-1 0 0 1 4.0 274.0)" dy="1.30em" text-anchor="start">بعد الممارسات الجديدة</text>
@@ -121,7 +121,7 @@ text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans','PingFa
 <circle class="slot" cx="320.0" cy="188.0" r="13.0"/>
 <circle class="slot" cx="356.0" cy="188.0" r="13.0"/>
 <circle class="slot" cx="392.0" cy="188.0" r="13.0"/>
-<text class="figure" transform="matrix(-1 0 0 1 230.0 44.0)" dy="0.00em" text-anchor="start">~20</text>
+<text class="figure" transform="matrix(-1 0 0 1 230.0 44.0)" dy="0.00em" text-anchor="start">⁦~20⁩</text>
 <text class="gain" transform="matrix(-1 0 0 1 230.0 252.0)" dy="0.00em" text-anchor="start">GRTgaz</text>
 <text class="body" transform="matrix(-1 0 0 1 230.0 274.0)" dy="0.00em" text-anchor="start">تطبيقًا في خطة AWS</text>
 <text class="body" transform="matrix(-1 0 0 1 230.0 274.0)" dy="1.30em" text-anchor="start">قدتُ نقل أهم 5 منها</text>
@@ -545,7 +545,7 @@ text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans','PingFa
 <circle class="mark" cx="622.5" cy="147.5" r="3.2"/>
 <circle class="mark" cx="631.5" cy="147.5" r="3.2"/>
 </g>
-<text class="figure" transform="matrix(-1 0 0 1 456.0 44.0)" dy="0.00em" text-anchor="start">~200</text>
+<text class="figure" transform="matrix(-1 0 0 1 456.0 44.0)" dy="0.00em" text-anchor="start">⁦~200⁩</text>
 <text class="gain" transform="matrix(-1 0 0 1 456.0 252.0)" dy="0.00em" text-anchor="start">TotalEnergies</text>
 <text class="body" transform="matrix(-1 0 0 1 456.0 274.0)" dy="0.00em" text-anchor="start">موقعًا بحريًا</text>
 <text class="body" transform="matrix(-1 0 0 1 456.0 274.0)" dy="1.30em" text-anchor="start">يغطيها منتج ذكاء اصطناعي</text>
@@ -757,7 +757,7 @@ text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans','PingFa
 <circle class="slot" cx="802.0" cy="214.0" r="5.8"/>
 <circle class="slot" cx="818.0" cy="214.0" r="5.8"/>
 <circle class="slot" cx="834.0" cy="214.0" r="5.8"/>
-<text class="figure" transform="matrix(-1 0 0 1 682.0 44.0)" dy="0.00em" text-anchor="start">&gt;90%</text>
+<text class="figure" transform="matrix(-1 0 0 1 682.0 44.0)" dy="0.00em" text-anchor="start">⁦&gt;90%⁩</text>
 <text class="gain" transform="matrix(-1 0 0 1 682.0 252.0)" dy="0.00em" text-anchor="start">Finastra · TotalEnergies</text>
 <text class="body" transform="matrix(-1 0 0 1 682.0 274.0)" dy="0.00em" text-anchor="start">تغطية اختبارات الوحدة</text>
 </g>

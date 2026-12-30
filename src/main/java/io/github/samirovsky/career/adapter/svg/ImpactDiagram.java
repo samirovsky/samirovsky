@@ -1,5 +1,6 @@
 package io.github.samirovsky.career.adapter.svg;
 
+import static io.github.samirovsky.career.adapter.svg.Svg.isolateLeftToRight;
 import static java.util.stream.Collectors.joining;
 
 import io.github.samirovsky.career.application.DiagramRenderer;
@@ -49,7 +50,7 @@ public final class ImpactDiagram implements DiagramRenderer {
 
     private static void drawWords(
             Canvas canvas, Result result, Messages messages, double x, double figureY, double nameY) {
-        canvas.text("figure", x, figureY, Anchor.START, result.figure());
+        canvas.text("figure", x, figureY, Anchor.START, isolateLeftToRight(result.figure()));
         canvas.text("gain", x, nameY, Anchor.START, result.name());
         canvas.text("body", x, nameY + 22, Anchor.START, messages.get("result." + result.id()));
     }

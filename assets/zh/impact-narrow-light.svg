@@ -90,7 +90,7 @@ text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans','PingFa
 <rect id="mark-productivity-3" class="mark" x="78.0" y="39.2" width="56.0" height="25.2" rx="6"/>
 <rect class="slot" x="78.0" y="10.0" width="56.0" height="25.2" rx="6"/>
 <rect id="mark-productivity-4" class="mark" x="78.0" y="10.0" width="56.0" height="25.2" rx="6"/>
-<text class="figure" transform="matrix(1 0 0 1 180.0 52.0)" dy="0.00em" text-anchor="start">~5×</text>
+<text class="figure" transform="matrix(1 0 0 1 180.0 52.0)" dy="0.00em" text-anchor="start">⁦~5×⁩</text>
 <text class="gain" transform="matrix(1 0 0 1 180.0 84.0)" dy="0.00em" text-anchor="start">ADP</text>
 <text class="body" transform="matrix(1 0 0 1 180.0 106.0)" dy="0.00em" text-anchor="start">团队效率</text>
 <text class="body" transform="matrix(1 0 0 1 180.0 106.0)" dy="1.30em" text-anchor="start">引入新实践之后</text>
@@ -121,7 +121,7 @@ text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans','PingFa
 <circle class="slot" cx="81.0" cy="291.0" r="10.8"/>
 <circle class="slot" cx="111.0" cy="291.0" r="10.8"/>
 <circle class="slot" cx="141.0" cy="291.0" r="10.8"/>
-<text class="figure" transform="matrix(1 0 0 1 180.0 228.0)" dy="0.00em" text-anchor="start">~20</text>
+<text class="figure" transform="matrix(1 0 0 1 180.0 228.0)" dy="0.00em" text-anchor="start">⁦~20⁩</text>
 <text class="gain" transform="matrix(1 0 0 1 180.0 260.0)" dy="0.00em" text-anchor="start">GRTgaz</text>
 <text class="body" transform="matrix(1 0 0 1 180.0 282.0)" dy="0.00em" text-anchor="start">个应用纳入 AWS 迁移计划</text>
 <text class="body" transform="matrix(1 0 0 1 180.0 282.0)" dy="1.30em" text-anchor="start">先主导 5 个核心应用</text>
@@ -545,7 +545,7 @@ text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans','PingFa
 <circle class="mark" cx="144.8" cy="433.3" r="2.7"/>
 <circle class="mark" cx="152.3" cy="433.3" r="2.7"/>
 </g>
-<text class="figure" transform="matrix(1 0 0 1 180.0 404.0)" dy="0.00em" text-anchor="start">~200</text>
+<text class="figure" transform="matrix(1 0 0 1 180.0 404.0)" dy="0.00em" text-anchor="start">⁦~200⁩</text>
 <text class="gain" transform="matrix(1 0 0 1 180.0 436.0)" dy="0.00em" text-anchor="start">TotalEnergies</text>
 <text class="body" transform="matrix(1 0 0 1 180.0 458.0)" dy="0.00em" text-anchor="start">个海上平台</text>
 <text class="body" transform="matrix(1 0 0 1 180.0 458.0)" dy="1.30em" text-anchor="start">由 AI 产品覆盖</text>
@@ -757,7 +757,7 @@ text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans','PingFa
 <circle class="slot" cx="115.5" cy="676.7" r="5.3"/>
 <circle class="slot" cx="130.1" cy="676.7" r="5.3"/>
 <circle class="slot" cx="144.7" cy="676.7" r="5.3"/>
-<text class="figure" transform="matrix(1 0 0 1 180.0 580.0)" dy="0.00em" text-anchor="start">&gt;90%</text>
+<text class="figure" transform="matrix(1 0 0 1 180.0 580.0)" dy="0.00em" text-anchor="start">⁦&gt;90%⁩</text>
 <text class="gain" transform="matrix(1 0 0 1 180.0 612.0)" dy="0.00em" text-anchor="start">Finastra · TotalEnergies</text>
 <text class="body" transform="matrix(1 0 0 1 180.0 634.0)" dy="0.00em" text-anchor="start">单元测试覆盖率</text>
 </g>
