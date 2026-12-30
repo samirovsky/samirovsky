@@ -1,0 +1,20 @@
+name: verify
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: 25, cache: maven }
+      - name: Test and check formatting
+        run: mvn -B verify
+      - name: Check that the published files match the code
+        run: |
+          mvn -B -q compile exec:java
+          git add -A
+          git diff --cached --exit-code --stat

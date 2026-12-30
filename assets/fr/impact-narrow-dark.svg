@@ -1,0 +1,765 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 704" width="380" height="704" role="img" aria-labelledby="t d">
+<title id="t">Impact</title>
+<desc id="d">ADP: ~5× la productivité de l'équipe avec les nouvelles pratiques. GRTgaz: ~20 applications du plan AWS, 5 principales pilotées. TotalEnergies: ~200 sites offshore couverts par un produit IA. Finastra · TotalEnergies: &gt;90% de couverture de tests unitaires.</desc>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans','PingFang SC','Microsoft YaHei','Noto Sans SC',Helvetica,Arial,sans-serif;font-size:12px;fill:#9198a1;direction:ltr}
+.strong{font-size:14px;font-weight:600;fill:#f0f6fc}
+.big{font-size:26px;font-weight:700;fill:#f0f6fc}
+.figure{font-size:40px;font-weight:700;fill:#f0f6fc}
+.role{font-size:14px}
+.did{font-size:18px;fill:#f0f6fc}
+.body{font-size:13px;fill:#f0f6fc}
+.gain{font-size:14px;font-weight:600;fill:#ff9a5c}
+.accent{fill:#ff9a5c}
+.band{stroke:#0d1117;stroke-width:1.5}
+.veil{fill:#0d1117;opacity:0;rx:0}
+.node{fill:#0d1117;stroke:#f0f6fc;stroke-width:2}
+.head{fill:#ff9a5c;stroke:#0d1117;stroke-width:3}
+.tick{fill:none;stroke:#4a525c}
+.span{stroke:#4a525c;stroke-width:3;stroke-linecap:round}
+.panel{fill:#151b23;stroke:#4a525c}
+.lane{fill:#151b23}
+.wire{fill:none;stroke:#4a525c;stroke-width:1.5}
+.hop{fill:none;stroke:#ff9a5c;stroke-width:4;stroke-linecap:round;stroke-dasharray:22 300;opacity:0}
+.glow{fill:#ff9a5c;fill-opacity:.12;stroke:#ff9a5c;stroke-width:2;opacity:0}
+.slot{fill:#4a525c;opacity:.45}
+.mark{fill:#ff9a5c}
+.scene{opacity:0}
+@media (prefers-reduced-motion:no-preference){
+@keyframes mark-productivity-0{0%{opacity:0}2.02%,97.98%{opacity:1}100%{opacity:0}}
+#mark-productivity-0{animation:mark-productivity-0 12.4s linear infinite}
+@keyframes mark-productivity-1{0%,2.58%{opacity:0}4.60%,97.98%{opacity:1}100%{opacity:0}}
+#mark-productivity-1{animation:mark-productivity-1 12.4s linear infinite}
+@keyframes mark-productivity-2{0%,5.16%{opacity:0}7.18%,97.98%{opacity:1}100%{opacity:0}}
+#mark-productivity-2{animation:mark-productivity-2 12.4s linear infinite}
+@keyframes mark-productivity-3{0%,7.74%{opacity:0}9.76%,97.98%{opacity:1}100%{opacity:0}}
+#mark-productivity-3{animation:mark-productivity-3 12.4s linear infinite}
+@keyframes mark-productivity-4{0%,10.32%{opacity:0}12.34%,97.98%{opacity:1}100%{opacity:0}}
+#mark-productivity-4{animation:mark-productivity-4 12.4s linear infinite}
+@keyframes marks-migration-0{0%,12.90%{opacity:0}14.92%,97.98%{opacity:1}100%{opacity:0}}
+#marks-migration-0{animation:marks-migration-0 12.4s linear infinite}
+@keyframes marks-emissions-0{0%,25.81%{opacity:0}27.82%,97.98%{opacity:1}100%{opacity:0}}
+#marks-emissions-0{animation:marks-emissions-0 12.4s linear infinite}
+@keyframes marks-emissions-1{0%,27.10%{opacity:0}29.11%,97.98%{opacity:1}100%{opacity:0}}
+#marks-emissions-1{animation:marks-emissions-1 12.4s linear infinite}
+@keyframes marks-emissions-2{0%,28.39%{opacity:0}30.40%,97.98%{opacity:1}100%{opacity:0}}
+#marks-emissions-2{animation:marks-emissions-2 12.4s linear infinite}
+@keyframes marks-emissions-3{0%,29.68%{opacity:0}31.69%,97.98%{opacity:1}100%{opacity:0}}
+#marks-emissions-3{animation:marks-emissions-3 12.4s linear infinite}
+@keyframes marks-emissions-4{0%,30.97%{opacity:0}32.98%,97.98%{opacity:1}100%{opacity:0}}
+#marks-emissions-4{animation:marks-emissions-4 12.4s linear infinite}
+@keyframes marks-emissions-5{0%,32.26%{opacity:0}34.27%,97.98%{opacity:1}100%{opacity:0}}
+#marks-emissions-5{animation:marks-emissions-5 12.4s linear infinite}
+@keyframes marks-emissions-6{0%,33.55%{opacity:0}35.56%,97.98%{opacity:1}100%{opacity:0}}
+#marks-emissions-6{animation:marks-emissions-6 12.4s linear infinite}
+@keyframes marks-emissions-7{0%,34.84%{opacity:0}36.85%,97.98%{opacity:1}100%{opacity:0}}
+#marks-emissions-7{animation:marks-emissions-7 12.4s linear infinite}
+@keyframes marks-emissions-8{0%,36.13%{opacity:0}38.15%,97.98%{opacity:1}100%{opacity:0}}
+#marks-emissions-8{animation:marks-emissions-8 12.4s linear infinite}
+@keyframes marks-emissions-9{0%,37.42%{opacity:0}39.44%,97.98%{opacity:1}100%{opacity:0}}
+#marks-emissions-9{animation:marks-emissions-9 12.4s linear infinite}
+@keyframes marks-coverage-0{0%,38.71%{opacity:0}40.73%,97.98%{opacity:1}100%{opacity:0}}
+#marks-coverage-0{animation:marks-coverage-0 12.4s linear infinite}
+@keyframes marks-coverage-1{0%,40.00%{opacity:0}42.02%,97.98%{opacity:1}100%{opacity:0}}
+#marks-coverage-1{animation:marks-coverage-1 12.4s linear infinite}
+@keyframes marks-coverage-2{0%,41.29%{opacity:0}43.31%,97.98%{opacity:1}100%{opacity:0}}
+#marks-coverage-2{animation:marks-coverage-2 12.4s linear infinite}
+@keyframes marks-coverage-3{0%,42.58%{opacity:0}44.60%,97.98%{opacity:1}100%{opacity:0}}
+#marks-coverage-3{animation:marks-coverage-3 12.4s linear infinite}
+@keyframes marks-coverage-4{0%,43.87%{opacity:0}45.89%,97.98%{opacity:1}100%{opacity:0}}
+#marks-coverage-4{animation:marks-coverage-4 12.4s linear infinite}
+@keyframes marks-coverage-5{0%,45.16%{opacity:0}47.18%,97.98%{opacity:1}100%{opacity:0}}
+#marks-coverage-5{animation:marks-coverage-5 12.4s linear infinite}
+@keyframes marks-coverage-6{0%,46.45%{opacity:0}48.47%,97.98%{opacity:1}100%{opacity:0}}
+#marks-coverage-6{animation:marks-coverage-6 12.4s linear infinite}
+@keyframes marks-coverage-7{0%,47.74%{opacity:0}49.76%,97.98%{opacity:1}100%{opacity:0}}
+#marks-coverage-7{animation:marks-coverage-7 12.4s linear infinite}
+@keyframes marks-coverage-8{0%,49.03%{opacity:0}51.05%,97.98%{opacity:1}100%{opacity:0}}
+#marks-coverage-8{animation:marks-coverage-8 12.4s linear infinite}
+}
+</style>
+<g transform="matrix(1 0 0 1 0 0)">
+<rect class="slot" x="6.0" y="126.8" width="56.0" height="25.2" rx="6"/>
+<rect class="slot" x="78.0" y="126.8" width="56.0" height="25.2" rx="6"/>
+<rect id="mark-productivity-0" class="mark" x="78.0" y="126.8" width="56.0" height="25.2" rx="6"/>
+<rect class="slot" x="78.0" y="97.6" width="56.0" height="25.2" rx="6"/>
+<rect id="mark-productivity-1" class="mark" x="78.0" y="97.6" width="56.0" height="25.2" rx="6"/>
+<rect class="slot" x="78.0" y="68.4" width="56.0" height="25.2" rx="6"/>
+<rect id="mark-productivity-2" class="mark" x="78.0" y="68.4" width="56.0" height="25.2" rx="6"/>
+<rect class="slot" x="78.0" y="39.2" width="56.0" height="25.2" rx="6"/>
+<rect id="mark-productivity-3" class="mark" x="78.0" y="39.2" width="56.0" height="25.2" rx="6"/>
+<rect class="slot" x="78.0" y="10.0" width="56.0" height="25.2" rx="6"/>
+<rect id="mark-productivity-4" class="mark" x="78.0" y="10.0" width="56.0" height="25.2" rx="6"/>
+<text class="figure" transform="matrix(1 0 0 1 180.0 52.0)" dy="0.00em" text-anchor="start">~5×</text>
+<text class="gain" transform="matrix(1 0 0 1 180.0 84.0)" dy="0.00em" text-anchor="start">ADP</text>
+<text class="body" transform="matrix(1 0 0 1 180.0 106.0)" dy="0.00em" text-anchor="start">la productivité de l'équipe</text>
+<text class="body" transform="matrix(1 0 0 1 180.0 106.0)" dy="1.30em" text-anchor="start">avec les nouvelles pratiques</text>
+<circle class="slot" cx="21.0" cy="201.0" r="10.8"/>
+<circle class="slot" cx="51.0" cy="201.0" r="10.8"/>
+<circle class="slot" cx="81.0" cy="201.0" r="10.8"/>
+<circle class="slot" cx="111.0" cy="201.0" r="10.8"/>
+<circle class="slot" cx="141.0" cy="201.0" r="10.8"/>
+<g id="marks-migration-0" class="marks">
+<circle class="mark" cx="21.0" cy="201.0" r="10.8"/>
+<circle class="mark" cx="51.0" cy="201.0" r="10.8"/>
+<circle class="mark" cx="81.0" cy="201.0" r="10.8"/>
+<circle class="mark" cx="111.0" cy="201.0" r="10.8"/>
+<circle class="mark" cx="141.0" cy="201.0" r="10.8"/>
+</g>
+<circle class="slot" cx="21.0" cy="231.0" r="10.8"/>
+<circle class="slot" cx="51.0" cy="231.0" r="10.8"/>
+<circle class="slot" cx="81.0" cy="231.0" r="10.8"/>
+<circle class="slot" cx="111.0" cy="231.0" r="10.8"/>
+<circle class="slot" cx="141.0" cy="231.0" r="10.8"/>
+<circle class="slot" cx="21.0" cy="261.0" r="10.8"/>
+<circle class="slot" cx="51.0" cy="261.0" r="10.8"/>
+<circle class="slot" cx="81.0" cy="261.0" r="10.8"/>
+<circle class="slot" cx="111.0" cy="261.0" r="10.8"/>
+<circle class="slot" cx="141.0" cy="261.0" r="10.8"/>
+<circle class="slot" cx="21.0" cy="291.0" r="10.8"/>
+<circle class="slot" cx="51.0" cy="291.0" r="10.8"/>
+<circle class="slot" cx="81.0" cy="291.0" r="10.8"/>
+<circle class="slot" cx="111.0" cy="291.0" r="10.8"/>
+<circle class="slot" cx="141.0" cy="291.0" r="10.8"/>
+<text class="figure" transform="matrix(1 0 0 1 180.0 228.0)" dy="0.00em" text-anchor="start">~20</text>
+<text class="gain" transform="matrix(1 0 0 1 180.0 260.0)" dy="0.00em" text-anchor="start">GRTgaz</text>
+<text class="body" transform="matrix(1 0 0 1 180.0 282.0)" dy="0.00em" text-anchor="start">applications du plan AWS,</text>
+<text class="body" transform="matrix(1 0 0 1 180.0 282.0)" dy="1.30em" text-anchor="start">5 principales pilotées</text>
+<circle class="slot" cx="9.8" cy="365.8" r="2.7"/>
+<circle class="slot" cx="17.3" cy="365.8" r="2.7"/>
+<circle class="slot" cx="24.8" cy="365.8" r="2.7"/>
+<circle class="slot" cx="32.3" cy="365.8" r="2.7"/>
+<circle class="slot" cx="39.8" cy="365.8" r="2.7"/>
+<circle class="slot" cx="47.3" cy="365.8" r="2.7"/>
+<circle class="slot" cx="54.8" cy="365.8" r="2.7"/>
+<circle class="slot" cx="62.3" cy="365.8" r="2.7"/>
+<circle class="slot" cx="69.8" cy="365.8" r="2.7"/>
+<circle class="slot" cx="77.3" cy="365.8" r="2.7"/>
+<circle class="slot" cx="84.8" cy="365.8" r="2.7"/>
+<circle class="slot" cx="92.3" cy="365.8" r="2.7"/>
+<circle class="slot" cx="99.8" cy="365.8" r="2.7"/>
+<circle class="slot" cx="107.3" cy="365.8" r="2.7"/>
+<circle class="slot" cx="114.8" cy="365.8" r="2.7"/>
+<circle class="slot" cx="122.3" cy="365.8" r="2.7"/>
+<circle class="slot" cx="129.8" cy="365.8" r="2.7"/>
+<circle class="slot" cx="137.3" cy="365.8" r="2.7"/>
+<circle class="slot" cx="144.8" cy="365.8" r="2.7"/>
+<circle class="slot" cx="152.3" cy="365.8" r="2.7"/>
+<g id="marks-emissions-0" class="marks">
+<circle class="mark" cx="9.8" cy="365.8" r="2.7"/>
+<circle class="mark" cx="17.3" cy="365.8" r="2.7"/>
+<circle class="mark" cx="24.8" cy="365.8" r="2.7"/>
+<circle class="mark" cx="32.3" cy="365.8" r="2.7"/>
+<circle class="mark" cx="39.8" cy="365.8" r="2.7"/>
+<circle class="mark" cx="47.3" cy="365.8" r="2.7"/>
+<circle class="mark" cx="54.8" cy="365.8" r="2.7"/>
+<circle class="mark" cx="62.3" cy="365.8" r="2.7"/>
+<circle class="mark" cx="69.8" cy="365.8" r="2.7"/>
+<circle class="mark" cx="77.3" cy="365.8" r="2.7"/>
+<circle class="mark" cx="84.8" cy="365.8" r="2.7"/>
+<circle class="mark" cx="92.3" cy="365.8" r="2.7"/>
+<circle class="mark" cx="99.8" cy="365.8" r="2.7"/>
+<circle class="mark" cx="107.3" cy="365.8" r="2.7"/>
+<circle class="mark" cx="114.8" cy="365.8" r="2.7"/>
+<circle class="mark" cx="122.3" cy="365.8" r="2.7"/>
+<circle class="mark" cx="129.8" cy="365.8" r="2.7"/>
+<circle class="mark" cx="137.3" cy="365.8" r="2.7"/>
+<circle class="mark" cx="144.8" cy="365.8" r="2.7"/>
+<circle class="mark" cx="152.3" cy="365.8" r="2.7"/>
+</g>
+<circle class="slot" cx="9.8" cy="373.3" r="2.7"/>
+<circle class="slot" cx="17.3" cy="373.3" r="2.7"/>
+<circle class="slot" cx="24.8" cy="373.3" r="2.7"/>
+<circle class="slot" cx="32.3" cy="373.3" r="2.7"/>
+<circle class="slot" cx="39.8" cy="373.3" r="2.7"/>
+<circle class="slot" cx="47.3" cy="373.3" r="2.7"/>
+<circle class="slot" cx="54.8" cy="373.3" r="2.7"/>
+<circle class="slot" cx="62.3" cy="373.3" r="2.7"/>
+<circle class="slot" cx="69.8" cy="373.3" r="2.7"/>
+<circle class="slot" cx="77.3" cy="373.3" r="2.7"/>
+<circle class="slot" cx="84.8" cy="373.3" r="2.7"/>
+<circle class="slot" cx="92.3" cy="373.3" r="2.7"/>
+<circle class="slot" cx="99.8" cy="373.3" r="2.7"/>
+<circle class="slot" cx="107.3" cy="373.3" r="2.7"/>
+<circle class="slot" cx="114.8" cy="373.3" r="2.7"/>
+<circle class="slot" cx="122.3" cy="373.3" r="2.7"/>
+<circle class="slot" cx="129.8" cy="373.3" r="2.7"/>
+<circle class="slot" cx="137.3" cy="373.3" r="2.7"/>
+<circle class="slot" cx="144.8" cy="373.3" r="2.7"/>
+<circle class="slot" cx="152.3" cy="373.3" r="2.7"/>
+<g id="marks-emissions-1" class="marks">
+<circle class="mark" cx="9.8" cy="373.3" r="2.7"/>
+<circle class="mark" cx="17.3" cy="373.3" r="2.7"/>
+<circle class="mark" cx="24.8" cy="373.3" r="2.7"/>
+<circle class="mark" cx="32.3" cy="373.3" r="2.7"/>
+<circle class="mark" cx="39.8" cy="373.3" r="2.7"/>
+<circle class="mark" cx="47.3" cy="373.3" r="2.7"/>
+<circle class="mark" cx="54.8" cy="373.3" r="2.7"/>
+<circle class="mark" cx="62.3" cy="373.3" r="2.7"/>
+<circle class="mark" cx="69.8" cy="373.3" r="2.7"/>
+<circle class="mark" cx="77.3" cy="373.3" r="2.7"/>
+<circle class="mark" cx="84.8" cy="373.3" r="2.7"/>
+<circle class="mark" cx="92.3" cy="373.3" r="2.7"/>
+<circle class="mark" cx="99.8" cy="373.3" r="2.7"/>
+<circle class="mark" cx="107.3" cy="373.3" r="2.7"/>
+<circle class="mark" cx="114.8" cy="373.3" r="2.7"/>
+<circle class="mark" cx="122.3" cy="373.3" r="2.7"/>
+<circle class="mark" cx="129.8" cy="373.3" r="2.7"/>
+<circle class="mark" cx="137.3" cy="373.3" r="2.7"/>
+<circle class="mark" cx="144.8" cy="373.3" r="2.7"/>
+<circle class="mark" cx="152.3" cy="373.3" r="2.7"/>
+</g>
+<circle class="slot" cx="9.8" cy="380.8" r="2.7"/>
+<circle class="slot" cx="17.3" cy="380.8" r="2.7"/>
+<circle class="slot" cx="24.8" cy="380.8" r="2.7"/>
+<circle class="slot" cx="32.3" cy="380.8" r="2.7"/>
+<circle class="slot" cx="39.8" cy="380.8" r="2.7"/>
+<circle class="slot" cx="47.3" cy="380.8" r="2.7"/>
+<circle class="slot" cx="54.8" cy="380.8" r="2.7"/>
+<circle class="slot" cx="62.3" cy="380.8" r="2.7"/>
+<circle class="slot" cx="69.8" cy="380.8" r="2.7"/>
+<circle class="slot" cx="77.3" cy="380.8" r="2.7"/>
+<circle class="slot" cx="84.8" cy="380.8" r="2.7"/>
+<circle class="slot" cx="92.3" cy="380.8" r="2.7"/>
+<circle class="slot" cx="99.8" cy="380.8" r="2.7"/>
+<circle class="slot" cx="107.3" cy="380.8" r="2.7"/>
+<circle class="slot" cx="114.8" cy="380.8" r="2.7"/>
+<circle class="slot" cx="122.3" cy="380.8" r="2.7"/>
+<circle class="slot" cx="129.8" cy="380.8" r="2.7"/>
+<circle class="slot" cx="137.3" cy="380.8" r="2.7"/>
+<circle class="slot" cx="144.8" cy="380.8" r="2.7"/>
+<circle class="slot" cx="152.3" cy="380.8" r="2.7"/>
+<g id="marks-emissions-2" class="marks">
+<circle class="mark" cx="9.8" cy="380.8" r="2.7"/>
+<circle class="mark" cx="17.3" cy="380.8" r="2.7"/>
+<circle class="mark" cx="24.8" cy="380.8" r="2.7"/>
+<circle class="mark" cx="32.3" cy="380.8" r="2.7"/>
+<circle class="mark" cx="39.8" cy="380.8" r="2.7"/>
+<circle class="mark" cx="47.3" cy="380.8" r="2.7"/>
+<circle class="mark" cx="54.8" cy="380.8" r="2.7"/>
+<circle class="mark" cx="62.3" cy="380.8" r="2.7"/>
+<circle class="mark" cx="69.8" cy="380.8" r="2.7"/>
+<circle class="mark" cx="77.3" cy="380.8" r="2.7"/>
+<circle class="mark" cx="84.8" cy="380.8" r="2.7"/>
+<circle class="mark" cx="92.3" cy="380.8" r="2.7"/>
+<circle class="mark" cx="99.8" cy="380.8" r="2.7"/>
+<circle class="mark" cx="107.3" cy="380.8" r="2.7"/>
+<circle class="mark" cx="114.8" cy="380.8" r="2.7"/>
+<circle class="mark" cx="122.3" cy="380.8" r="2.7"/>
+<circle class="mark" cx="129.8" cy="380.8" r="2.7"/>
+<circle class="mark" cx="137.3" cy="380.8" r="2.7"/>
+<circle class="mark" cx="144.8" cy="380.8" r="2.7"/>
+<circle class="mark" cx="152.3" cy="380.8" r="2.7"/>
+</g>
+<circle class="slot" cx="9.8" cy="388.3" r="2.7"/>
+<circle class="slot" cx="17.3" cy="388.3" r="2.7"/>
+<circle class="slot" cx="24.8" cy="388.3" r="2.7"/>
+<circle class="slot" cx="32.3" cy="388.3" r="2.7"/>
+<circle class="slot" cx="39.8" cy="388.3" r="2.7"/>
+<circle class="slot" cx="47.3" cy="388.3" r="2.7"/>
+<circle class="slot" cx="54.8" cy="388.3" r="2.7"/>
+<circle class="slot" cx="62.3" cy="388.3" r="2.7"/>
+<circle class="slot" cx="69.8" cy="388.3" r="2.7"/>
+<circle class="slot" cx="77.3" cy="388.3" r="2.7"/>
+<circle class="slot" cx="84.8" cy="388.3" r="2.7"/>
+<circle class="slot" cx="92.3" cy="388.3" r="2.7"/>
+<circle class="slot" cx="99.8" cy="388.3" r="2.7"/>
+<circle class="slot" cx="107.3" cy="388.3" r="2.7"/>
+<circle class="slot" cx="114.8" cy="388.3" r="2.7"/>
+<circle class="slot" cx="122.3" cy="388.3" r="2.7"/>
+<circle class="slot" cx="129.8" cy="388.3" r="2.7"/>
+<circle class="slot" cx="137.3" cy="388.3" r="2.7"/>
+<circle class="slot" cx="144.8" cy="388.3" r="2.7"/>
+<circle class="slot" cx="152.3" cy="388.3" r="2.7"/>
+<g id="marks-emissions-3" class="marks">
+<circle class="mark" cx="9.8" cy="388.3" r="2.7"/>
+<circle class="mark" cx="17.3" cy="388.3" r="2.7"/>
+<circle class="mark" cx="24.8" cy="388.3" r="2.7"/>
+<circle class="mark" cx="32.3" cy="388.3" r="2.7"/>
+<circle class="mark" cx="39.8" cy="388.3" r="2.7"/>
+<circle class="mark" cx="47.3" cy="388.3" r="2.7"/>
+<circle class="mark" cx="54.8" cy="388.3" r="2.7"/>
+<circle class="mark" cx="62.3" cy="388.3" r="2.7"/>
+<circle class="mark" cx="69.8" cy="388.3" r="2.7"/>
+<circle class="mark" cx="77.3" cy="388.3" r="2.7"/>
+<circle class="mark" cx="84.8" cy="388.3" r="2.7"/>
+<circle class="mark" cx="92.3" cy="388.3" r="2.7"/>
+<circle class="mark" cx="99.8" cy="388.3" r="2.7"/>
+<circle class="mark" cx="107.3" cy="388.3" r="2.7"/>
+<circle class="mark" cx="114.8" cy="388.3" r="2.7"/>
+<circle class="mark" cx="122.3" cy="388.3" r="2.7"/>
+<circle class="mark" cx="129.8" cy="388.3" r="2.7"/>
+<circle class="mark" cx="137.3" cy="388.3" r="2.7"/>
+<circle class="mark" cx="144.8" cy="388.3" r="2.7"/>
+<circle class="mark" cx="152.3" cy="388.3" r="2.7"/>
+</g>
+<circle class="slot" cx="9.8" cy="395.8" r="2.7"/>
+<circle class="slot" cx="17.3" cy="395.8" r="2.7"/>
+<circle class="slot" cx="24.8" cy="395.8" r="2.7"/>
+<circle class="slot" cx="32.3" cy="395.8" r="2.7"/>
+<circle class="slot" cx="39.8" cy="395.8" r="2.7"/>
+<circle class="slot" cx="47.3" cy="395.8" r="2.7"/>
+<circle class="slot" cx="54.8" cy="395.8" r="2.7"/>
+<circle class="slot" cx="62.3" cy="395.8" r="2.7"/>
+<circle class="slot" cx="69.8" cy="395.8" r="2.7"/>
+<circle class="slot" cx="77.3" cy="395.8" r="2.7"/>
+<circle class="slot" cx="84.8" cy="395.8" r="2.7"/>
+<circle class="slot" cx="92.3" cy="395.8" r="2.7"/>
+<circle class="slot" cx="99.8" cy="395.8" r="2.7"/>
+<circle class="slot" cx="107.3" cy="395.8" r="2.7"/>
+<circle class="slot" cx="114.8" cy="395.8" r="2.7"/>
+<circle class="slot" cx="122.3" cy="395.8" r="2.7"/>
+<circle class="slot" cx="129.8" cy="395.8" r="2.7"/>
+<circle class="slot" cx="137.3" cy="395.8" r="2.7"/>
+<circle class="slot" cx="144.8" cy="395.8" r="2.7"/>
+<circle class="slot" cx="152.3" cy="395.8" r="2.7"/>
+<g id="marks-emissions-4" class="marks">
+<circle class="mark" cx="9.8" cy="395.8" r="2.7"/>
+<circle class="mark" cx="17.3" cy="395.8" r="2.7"/>
+<circle class="mark" cx="24.8" cy="395.8" r="2.7"/>
+<circle class="mark" cx="32.3" cy="395.8" r="2.7"/>
+<circle class="mark" cx="39.8" cy="395.8" r="2.7"/>
+<circle class="mark" cx="47.3" cy="395.8" r="2.7"/>
+<circle class="mark" cx="54.8" cy="395.8" r="2.7"/>
+<circle class="mark" cx="62.3" cy="395.8" r="2.7"/>
+<circle class="mark" cx="69.8" cy="395.8" r="2.7"/>
+<circle class="mark" cx="77.3" cy="395.8" r="2.7"/>
+<circle class="mark" cx="84.8" cy="395.8" r="2.7"/>
+<circle class="mark" cx="92.3" cy="395.8" r="2.7"/>
+<circle class="mark" cx="99.8" cy="395.8" r="2.7"/>
+<circle class="mark" cx="107.3" cy="395.8" r="2.7"/>
+<circle class="mark" cx="114.8" cy="395.8" r="2.7"/>
+<circle class="mark" cx="122.3" cy="395.8" r="2.7"/>
+<circle class="mark" cx="129.8" cy="395.8" r="2.7"/>
+<circle class="mark" cx="137.3" cy="395.8" r="2.7"/>
+<circle class="mark" cx="144.8" cy="395.8" r="2.7"/>
+<circle class="mark" cx="152.3" cy="395.8" r="2.7"/>
+</g>
+<circle class="slot" cx="9.8" cy="403.3" r="2.7"/>
+<circle class="slot" cx="17.3" cy="403.3" r="2.7"/>
+<circle class="slot" cx="24.8" cy="403.3" r="2.7"/>
+<circle class="slot" cx="32.3" cy="403.3" r="2.7"/>
+<circle class="slot" cx="39.8" cy="403.3" r="2.7"/>
+<circle class="slot" cx="47.3" cy="403.3" r="2.7"/>
+<circle class="slot" cx="54.8" cy="403.3" r="2.7"/>
+<circle class="slot" cx="62.3" cy="403.3" r="2.7"/>
+<circle class="slot" cx="69.8" cy="403.3" r="2.7"/>
+<circle class="slot" cx="77.3" cy="403.3" r="2.7"/>
+<circle class="slot" cx="84.8" cy="403.3" r="2.7"/>
+<circle class="slot" cx="92.3" cy="403.3" r="2.7"/>
+<circle class="slot" cx="99.8" cy="403.3" r="2.7"/>
+<circle class="slot" cx="107.3" cy="403.3" r="2.7"/>
+<circle class="slot" cx="114.8" cy="403.3" r="2.7"/>
+<circle class="slot" cx="122.3" cy="403.3" r="2.7"/>
+<circle class="slot" cx="129.8" cy="403.3" r="2.7"/>
+<circle class="slot" cx="137.3" cy="403.3" r="2.7"/>
+<circle class="slot" cx="144.8" cy="403.3" r="2.7"/>
+<circle class="slot" cx="152.3" cy="403.3" r="2.7"/>
+<g id="marks-emissions-5" class="marks">
+<circle class="mark" cx="9.8" cy="403.3" r="2.7"/>
+<circle class="mark" cx="17.3" cy="403.3" r="2.7"/>
+<circle class="mark" cx="24.8" cy="403.3" r="2.7"/>
+<circle class="mark" cx="32.3" cy="403.3" r="2.7"/>
+<circle class="mark" cx="39.8" cy="403.3" r="2.7"/>
+<circle class="mark" cx="47.3" cy="403.3" r="2.7"/>
+<circle class="mark" cx="54.8" cy="403.3" r="2.7"/>
+<circle class="mark" cx="62.3" cy="403.3" r="2.7"/>
+<circle class="mark" cx="69.8" cy="403.3" r="2.7"/>
+<circle class="mark" cx="77.3" cy="403.3" r="2.7"/>
+<circle class="mark" cx="84.8" cy="403.3" r="2.7"/>
+<circle class="mark" cx="92.3" cy="403.3" r="2.7"/>
+<circle class="mark" cx="99.8" cy="403.3" r="2.7"/>
+<circle class="mark" cx="107.3" cy="403.3" r="2.7"/>
+<circle class="mark" cx="114.8" cy="403.3" r="2.7"/>
+<circle class="mark" cx="122.3" cy="403.3" r="2.7"/>
+<circle class="mark" cx="129.8" cy="403.3" r="2.7"/>
+<circle class="mark" cx="137.3" cy="403.3" r="2.7"/>
+<circle class="mark" cx="144.8" cy="403.3" r="2.7"/>
+<circle class="mark" cx="152.3" cy="403.3" r="2.7"/>
+</g>
+<circle class="slot" cx="9.8" cy="410.8" r="2.7"/>
+<circle class="slot" cx="17.3" cy="410.8" r="2.7"/>
+<circle class="slot" cx="24.8" cy="410.8" r="2.7"/>
+<circle class="slot" cx="32.3" cy="410.8" r="2.7"/>
+<circle class="slot" cx="39.8" cy="410.8" r="2.7"/>
+<circle class="slot" cx="47.3" cy="410.8" r="2.7"/>
+<circle class="slot" cx="54.8" cy="410.8" r="2.7"/>
+<circle class="slot" cx="62.3" cy="410.8" r="2.7"/>
+<circle class="slot" cx="69.8" cy="410.8" r="2.7"/>
+<circle class="slot" cx="77.3" cy="410.8" r="2.7"/>
+<circle class="slot" cx="84.8" cy="410.8" r="2.7"/>
+<circle class="slot" cx="92.3" cy="410.8" r="2.7"/>
+<circle class="slot" cx="99.8" cy="410.8" r="2.7"/>
+<circle class="slot" cx="107.3" cy="410.8" r="2.7"/>
+<circle class="slot" cx="114.8" cy="410.8" r="2.7"/>
+<circle class="slot" cx="122.3" cy="410.8" r="2.7"/>
+<circle class="slot" cx="129.8" cy="410.8" r="2.7"/>
+<circle class="slot" cx="137.3" cy="410.8" r="2.7"/>
+<circle class="slot" cx="144.8" cy="410.8" r="2.7"/>
+<circle class="slot" cx="152.3" cy="410.8" r="2.7"/>
+<g id="marks-emissions-6" class="marks">
+<circle class="mark" cx="9.8" cy="410.8" r="2.7"/>
+<circle class="mark" cx="17.3" cy="410.8" r="2.7"/>
+<circle class="mark" cx="24.8" cy="410.8" r="2.7"/>
+<circle class="mark" cx="32.3" cy="410.8" r="2.7"/>
+<circle class="mark" cx="39.8" cy="410.8" r="2.7"/>
+<circle class="mark" cx="47.3" cy="410.8" r="2.7"/>
+<circle class="mark" cx="54.8" cy="410.8" r="2.7"/>
+<circle class="mark" cx="62.3" cy="410.8" r="2.7"/>
+<circle class="mark" cx="69.8" cy="410.8" r="2.7"/>
+<circle class="mark" cx="77.3" cy="410.8" r="2.7"/>
+<circle class="mark" cx="84.8" cy="410.8" r="2.7"/>
+<circle class="mark" cx="92.3" cy="410.8" r="2.7"/>
+<circle class="mark" cx="99.8" cy="410.8" r="2.7"/>
+<circle class="mark" cx="107.3" cy="410.8" r="2.7"/>
+<circle class="mark" cx="114.8" cy="410.8" r="2.7"/>
+<circle class="mark" cx="122.3" cy="410.8" r="2.7"/>
+<circle class="mark" cx="129.8" cy="410.8" r="2.7"/>
+<circle class="mark" cx="137.3" cy="410.8" r="2.7"/>
+<circle class="mark" cx="144.8" cy="410.8" r="2.7"/>
+<circle class="mark" cx="152.3" cy="410.8" r="2.7"/>
+</g>
+<circle class="slot" cx="9.8" cy="418.3" r="2.7"/>
+<circle class="slot" cx="17.3" cy="418.3" r="2.7"/>
+<circle class="slot" cx="24.8" cy="418.3" r="2.7"/>
+<circle class="slot" cx="32.3" cy="418.3" r="2.7"/>
+<circle class="slot" cx="39.8" cy="418.3" r="2.7"/>
+<circle class="slot" cx="47.3" cy="418.3" r="2.7"/>
+<circle class="slot" cx="54.8" cy="418.3" r="2.7"/>
+<circle class="slot" cx="62.3" cy="418.3" r="2.7"/>
+<circle class="slot" cx="69.8" cy="418.3" r="2.7"/>
+<circle class="slot" cx="77.3" cy="418.3" r="2.7"/>
+<circle class="slot" cx="84.8" cy="418.3" r="2.7"/>
+<circle class="slot" cx="92.3" cy="418.3" r="2.7"/>
+<circle class="slot" cx="99.8" cy="418.3" r="2.7"/>
+<circle class="slot" cx="107.3" cy="418.3" r="2.7"/>
+<circle class="slot" cx="114.8" cy="418.3" r="2.7"/>
+<circle class="slot" cx="122.3" cy="418.3" r="2.7"/>
+<circle class="slot" cx="129.8" cy="418.3" r="2.7"/>
+<circle class="slot" cx="137.3" cy="418.3" r="2.7"/>
+<circle class="slot" cx="144.8" cy="418.3" r="2.7"/>
+<circle class="slot" cx="152.3" cy="418.3" r="2.7"/>
+<g id="marks-emissions-7" class="marks">
+<circle class="mark" cx="9.8" cy="418.3" r="2.7"/>
+<circle class="mark" cx="17.3" cy="418.3" r="2.7"/>
+<circle class="mark" cx="24.8" cy="418.3" r="2.7"/>
+<circle class="mark" cx="32.3" cy="418.3" r="2.7"/>
+<circle class="mark" cx="39.8" cy="418.3" r="2.7"/>
+<circle class="mark" cx="47.3" cy="418.3" r="2.7"/>
+<circle class="mark" cx="54.8" cy="418.3" r="2.7"/>
+<circle class="mark" cx="62.3" cy="418.3" r="2.7"/>
+<circle class="mark" cx="69.8" cy="418.3" r="2.7"/>
+<circle class="mark" cx="77.3" cy="418.3" r="2.7"/>
+<circle class="mark" cx="84.8" cy="418.3" r="2.7"/>
+<circle class="mark" cx="92.3" cy="418.3" r="2.7"/>
+<circle class="mark" cx="99.8" cy="418.3" r="2.7"/>
+<circle class="mark" cx="107.3" cy="418.3" r="2.7"/>
+<circle class="mark" cx="114.8" cy="418.3" r="2.7"/>
+<circle class="mark" cx="122.3" cy="418.3" r="2.7"/>
+<circle class="mark" cx="129.8" cy="418.3" r="2.7"/>
+<circle class="mark" cx="137.3" cy="418.3" r="2.7"/>
+<circle class="mark" cx="144.8" cy="418.3" r="2.7"/>
+<circle class="mark" cx="152.3" cy="418.3" r="2.7"/>
+</g>
+<circle class="slot" cx="9.8" cy="425.8" r="2.7"/>
+<circle class="slot" cx="17.3" cy="425.8" r="2.7"/>
+<circle class="slot" cx="24.8" cy="425.8" r="2.7"/>
+<circle class="slot" cx="32.3" cy="425.8" r="2.7"/>
+<circle class="slot" cx="39.8" cy="425.8" r="2.7"/>
+<circle class="slot" cx="47.3" cy="425.8" r="2.7"/>
+<circle class="slot" cx="54.8" cy="425.8" r="2.7"/>
+<circle class="slot" cx="62.3" cy="425.8" r="2.7"/>
+<circle class="slot" cx="69.8" cy="425.8" r="2.7"/>
+<circle class="slot" cx="77.3" cy="425.8" r="2.7"/>
+<circle class="slot" cx="84.8" cy="425.8" r="2.7"/>
+<circle class="slot" cx="92.3" cy="425.8" r="2.7"/>
+<circle class="slot" cx="99.8" cy="425.8" r="2.7"/>
+<circle class="slot" cx="107.3" cy="425.8" r="2.7"/>
+<circle class="slot" cx="114.8" cy="425.8" r="2.7"/>
+<circle class="slot" cx="122.3" cy="425.8" r="2.7"/>
+<circle class="slot" cx="129.8" cy="425.8" r="2.7"/>
+<circle class="slot" cx="137.3" cy="425.8" r="2.7"/>
+<circle class="slot" cx="144.8" cy="425.8" r="2.7"/>
+<circle class="slot" cx="152.3" cy="425.8" r="2.7"/>
+<g id="marks-emissions-8" class="marks">
+<circle class="mark" cx="9.8" cy="425.8" r="2.7"/>
+<circle class="mark" cx="17.3" cy="425.8" r="2.7"/>
+<circle class="mark" cx="24.8" cy="425.8" r="2.7"/>
+<circle class="mark" cx="32.3" cy="425.8" r="2.7"/>
+<circle class="mark" cx="39.8" cy="425.8" r="2.7"/>
+<circle class="mark" cx="47.3" cy="425.8" r="2.7"/>
+<circle class="mark" cx="54.8" cy="425.8" r="2.7"/>
+<circle class="mark" cx="62.3" cy="425.8" r="2.7"/>
+<circle class="mark" cx="69.8" cy="425.8" r="2.7"/>
+<circle class="mark" cx="77.3" cy="425.8" r="2.7"/>
+<circle class="mark" cx="84.8" cy="425.8" r="2.7"/>
+<circle class="mark" cx="92.3" cy="425.8" r="2.7"/>
+<circle class="mark" cx="99.8" cy="425.8" r="2.7"/>
+<circle class="mark" cx="107.3" cy="425.8" r="2.7"/>
+<circle class="mark" cx="114.8" cy="425.8" r="2.7"/>
+<circle class="mark" cx="122.3" cy="425.8" r="2.7"/>
+<circle class="mark" cx="129.8" cy="425.8" r="2.7"/>
+<circle class="mark" cx="137.3" cy="425.8" r="2.7"/>
+<circle class="mark" cx="144.8" cy="425.8" r="2.7"/>
+<circle class="mark" cx="152.3" cy="425.8" r="2.7"/>
+</g>
+<circle class="slot" cx="9.8" cy="433.3" r="2.7"/>
+<circle class="slot" cx="17.3" cy="433.3" r="2.7"/>
+<circle class="slot" cx="24.8" cy="433.3" r="2.7"/>
+<circle class="slot" cx="32.3" cy="433.3" r="2.7"/>
+<circle class="slot" cx="39.8" cy="433.3" r="2.7"/>
+<circle class="slot" cx="47.3" cy="433.3" r="2.7"/>
+<circle class="slot" cx="54.8" cy="433.3" r="2.7"/>
+<circle class="slot" cx="62.3" cy="433.3" r="2.7"/>
+<circle class="slot" cx="69.8" cy="433.3" r="2.7"/>
+<circle class="slot" cx="77.3" cy="433.3" r="2.7"/>
+<circle class="slot" cx="84.8" cy="433.3" r="2.7"/>
+<circle class="slot" cx="92.3" cy="433.3" r="2.7"/>
+<circle class="slot" cx="99.8" cy="433.3" r="2.7"/>
+<circle class="slot" cx="107.3" cy="433.3" r="2.7"/>
+<circle class="slot" cx="114.8" cy="433.3" r="2.7"/>
+<circle class="slot" cx="122.3" cy="433.3" r="2.7"/>
+<circle class="slot" cx="129.8" cy="433.3" r="2.7"/>
+<circle class="slot" cx="137.3" cy="433.3" r="2.7"/>
+<circle class="slot" cx="144.8" cy="433.3" r="2.7"/>
+<circle class="slot" cx="152.3" cy="433.3" r="2.7"/>
+<g id="marks-emissions-9" class="marks">
+<circle class="mark" cx="9.8" cy="433.3" r="2.7"/>
+<circle class="mark" cx="17.3" cy="433.3" r="2.7"/>
+<circle class="mark" cx="24.8" cy="433.3" r="2.7"/>
+<circle class="mark" cx="32.3" cy="433.3" r="2.7"/>
+<circle class="mark" cx="39.8" cy="433.3" r="2.7"/>
+<circle class="mark" cx="47.3" cy="433.3" r="2.7"/>
+<circle class="mark" cx="54.8" cy="433.3" r="2.7"/>
+<circle class="mark" cx="62.3" cy="433.3" r="2.7"/>
+<circle class="mark" cx="69.8" cy="433.3" r="2.7"/>
+<circle class="mark" cx="77.3" cy="433.3" r="2.7"/>
+<circle class="mark" cx="84.8" cy="433.3" r="2.7"/>
+<circle class="mark" cx="92.3" cy="433.3" r="2.7"/>
+<circle class="mark" cx="99.8" cy="433.3" r="2.7"/>
+<circle class="mark" cx="107.3" cy="433.3" r="2.7"/>
+<circle class="mark" cx="114.8" cy="433.3" r="2.7"/>
+<circle class="mark" cx="122.3" cy="433.3" r="2.7"/>
+<circle class="mark" cx="129.8" cy="433.3" r="2.7"/>
+<circle class="mark" cx="137.3" cy="433.3" r="2.7"/>
+<circle class="mark" cx="144.8" cy="433.3" r="2.7"/>
+<circle class="mark" cx="152.3" cy="433.3" r="2.7"/>
+</g>
+<text class="figure" transform="matrix(1 0 0 1 180.0 404.0)" dy="0.00em" text-anchor="start">~200</text>
+<text class="gain" transform="matrix(1 0 0 1 180.0 436.0)" dy="0.00em" text-anchor="start">TotalEnergies</text>
+<text class="body" transform="matrix(1 0 0 1 180.0 458.0)" dy="0.00em" text-anchor="start">sites offshore couverts</text>
+<text class="body" transform="matrix(1 0 0 1 180.0 458.0)" dy="1.30em" text-anchor="start">par un produit IA</text>
+<circle class="slot" cx="13.3" cy="545.3" r="5.3"/>
+<circle class="slot" cx="27.9" cy="545.3" r="5.3"/>
+<circle class="slot" cx="42.5" cy="545.3" r="5.3"/>
+<circle class="slot" cx="57.1" cy="545.3" r="5.3"/>
+<circle class="slot" cx="71.7" cy="545.3" r="5.3"/>
+<circle class="slot" cx="86.3" cy="545.3" r="5.3"/>
+<circle class="slot" cx="100.9" cy="545.3" r="5.3"/>
+<circle class="slot" cx="115.5" cy="545.3" r="5.3"/>
+<circle class="slot" cx="130.1" cy="545.3" r="5.3"/>
+<circle class="slot" cx="144.7" cy="545.3" r="5.3"/>
+<g id="marks-coverage-0" class="marks">
+<circle class="mark" cx="13.3" cy="545.3" r="5.3"/>
+<circle class="mark" cx="27.9" cy="545.3" r="5.3"/>
+<circle class="mark" cx="42.5" cy="545.3" r="5.3"/>
+<circle class="mark" cx="57.1" cy="545.3" r="5.3"/>
+<circle class="mark" cx="71.7" cy="545.3" r="5.3"/>
+<circle class="mark" cx="86.3" cy="545.3" r="5.3"/>
+<circle class="mark" cx="100.9" cy="545.3" r="5.3"/>
+<circle class="mark" cx="115.5" cy="545.3" r="5.3"/>
+<circle class="mark" cx="130.1" cy="545.3" r="5.3"/>
+<circle class="mark" cx="144.7" cy="545.3" r="5.3"/>
+</g>
+<circle class="slot" cx="13.3" cy="559.9" r="5.3"/>
+<circle class="slot" cx="27.9" cy="559.9" r="5.3"/>
+<circle class="slot" cx="42.5" cy="559.9" r="5.3"/>
+<circle class="slot" cx="57.1" cy="559.9" r="5.3"/>
+<circle class="slot" cx="71.7" cy="559.9" r="5.3"/>
+<circle class="slot" cx="86.3" cy="559.9" r="5.3"/>
+<circle class="slot" cx="100.9" cy="559.9" r="5.3"/>
+<circle class="slot" cx="115.5" cy="559.9" r="5.3"/>
+<circle class="slot" cx="130.1" cy="559.9" r="5.3"/>
+<circle class="slot" cx="144.7" cy="559.9" r="5.3"/>
+<g id="marks-coverage-1" class="marks">
+<circle class="mark" cx="13.3" cy="559.9" r="5.3"/>
+<circle class="mark" cx="27.9" cy="559.9" r="5.3"/>
+<circle class="mark" cx="42.5" cy="559.9" r="5.3"/>
+<circle class="mark" cx="57.1" cy="559.9" r="5.3"/>
+<circle class="mark" cx="71.7" cy="559.9" r="5.3"/>
+<circle class="mark" cx="86.3" cy="559.9" r="5.3"/>
+<circle class="mark" cx="100.9" cy="559.9" r="5.3"/>
+<circle class="mark" cx="115.5" cy="559.9" r="5.3"/>
+<circle class="mark" cx="130.1" cy="559.9" r="5.3"/>
+<circle class="mark" cx="144.7" cy="559.9" r="5.3"/>
+</g>
+<circle class="slot" cx="13.3" cy="574.5" r="5.3"/>
+<circle class="slot" cx="27.9" cy="574.5" r="5.3"/>
+<circle class="slot" cx="42.5" cy="574.5" r="5.3"/>
+<circle class="slot" cx="57.1" cy="574.5" r="5.3"/>
+<circle class="slot" cx="71.7" cy="574.5" r="5.3"/>
+<circle class="slot" cx="86.3" cy="574.5" r="5.3"/>
+<circle class="slot" cx="100.9" cy="574.5" r="5.3"/>
+<circle class="slot" cx="115.5" cy="574.5" r="5.3"/>
+<circle class="slot" cx="130.1" cy="574.5" r="5.3"/>
+<circle class="slot" cx="144.7" cy="574.5" r="5.3"/>
+<g id="marks-coverage-2" class="marks">
+<circle class="mark" cx="13.3" cy="574.5" r="5.3"/>
+<circle class="mark" cx="27.9" cy="574.5" r="5.3"/>
+<circle class="mark" cx="42.5" cy="574.5" r="5.3"/>
+<circle class="mark" cx="57.1" cy="574.5" r="5.3"/>
+<circle class="mark" cx="71.7" cy="574.5" r="5.3"/>
+<circle class="mark" cx="86.3" cy="574.5" r="5.3"/>
+<circle class="mark" cx="100.9" cy="574.5" r="5.3"/>
+<circle class="mark" cx="115.5" cy="574.5" r="5.3"/>
+<circle class="mark" cx="130.1" cy="574.5" r="5.3"/>
+<circle class="mark" cx="144.7" cy="574.5" r="5.3"/>
+</g>
+<circle class="slot" cx="13.3" cy="589.1" r="5.3"/>
+<circle class="slot" cx="27.9" cy="589.1" r="5.3"/>
+<circle class="slot" cx="42.5" cy="589.1" r="5.3"/>
+<circle class="slot" cx="57.1" cy="589.1" r="5.3"/>
+<circle class="slot" cx="71.7" cy="589.1" r="5.3"/>
+<circle class="slot" cx="86.3" cy="589.1" r="5.3"/>
+<circle class="slot" cx="100.9" cy="589.1" r="5.3"/>
+<circle class="slot" cx="115.5" cy="589.1" r="5.3"/>
+<circle class="slot" cx="130.1" cy="589.1" r="5.3"/>
+<circle class="slot" cx="144.7" cy="589.1" r="5.3"/>
+<g id="marks-coverage-3" class="marks">
+<circle class="mark" cx="13.3" cy="589.1" r="5.3"/>
+<circle class="mark" cx="27.9" cy="589.1" r="5.3"/>
+<circle class="mark" cx="42.5" cy="589.1" r="5.3"/>
+<circle class="mark" cx="57.1" cy="589.1" r="5.3"/>
+<circle class="mark" cx="71.7" cy="589.1" r="5.3"/>
+<circle class="mark" cx="86.3" cy="589.1" r="5.3"/>
+<circle class="mark" cx="100.9" cy="589.1" r="5.3"/>
+<circle class="mark" cx="115.5" cy="589.1" r="5.3"/>
+<circle class="mark" cx="130.1" cy="589.1" r="5.3"/>
+<circle class="mark" cx="144.7" cy="589.1" r="5.3"/>
+</g>
+<circle class="slot" cx="13.3" cy="603.7" r="5.3"/>
+<circle class="slot" cx="27.9" cy="603.7" r="5.3"/>
+<circle class="slot" cx="42.5" cy="603.7" r="5.3"/>
+<circle class="slot" cx="57.1" cy="603.7" r="5.3"/>
+<circle class="slot" cx="71.7" cy="603.7" r="5.3"/>
+<circle class="slot" cx="86.3" cy="603.7" r="5.3"/>
+<circle class="slot" cx="100.9" cy="603.7" r="5.3"/>
+<circle class="slot" cx="115.5" cy="603.7" r="5.3"/>
+<circle class="slot" cx="130.1" cy="603.7" r="5.3"/>
+<circle class="slot" cx="144.7" cy="603.7" r="5.3"/>
+<g id="marks-coverage-4" class="marks">
+<circle class="mark" cx="13.3" cy="603.7" r="5.3"/>
+<circle class="mark" cx="27.9" cy="603.7" r="5.3"/>
+<circle class="mark" cx="42.5" cy="603.7" r="5.3"/>
+<circle class="mark" cx="57.1" cy="603.7" r="5.3"/>
+<circle class="mark" cx="71.7" cy="603.7" r="5.3"/>
+<circle class="mark" cx="86.3" cy="603.7" r="5.3"/>
+<circle class="mark" cx="100.9" cy="603.7" r="5.3"/>
+<circle class="mark" cx="115.5" cy="603.7" r="5.3"/>
+<circle class="mark" cx="130.1" cy="603.7" r="5.3"/>
+<circle class="mark" cx="144.7" cy="603.7" r="5.3"/>
+</g>
+<circle class="slot" cx="13.3" cy="618.3" r="5.3"/>
+<circle class="slot" cx="27.9" cy="618.3" r="5.3"/>
+<circle class="slot" cx="42.5" cy="618.3" r="5.3"/>
+<circle class="slot" cx="57.1" cy="618.3" r="5.3"/>
+<circle class="slot" cx="71.7" cy="618.3" r="5.3"/>
+<circle class="slot" cx="86.3" cy="618.3" r="5.3"/>
+<circle class="slot" cx="100.9" cy="618.3" r="5.3"/>
+<circle class="slot" cx="115.5" cy="618.3" r="5.3"/>
+<circle class="slot" cx="130.1" cy="618.3" r="5.3"/>
+<circle class="slot" cx="144.7" cy="618.3" r="5.3"/>
+<g id="marks-coverage-5" class="marks">
+<circle class="mark" cx="13.3" cy="618.3" r="5.3"/>
+<circle class="mark" cx="27.9" cy="618.3" r="5.3"/>
+<circle class="mark" cx="42.5" cy="618.3" r="5.3"/>
+<circle class="mark" cx="57.1" cy="618.3" r="5.3"/>
+<circle class="mark" cx="71.7" cy="618.3" r="5.3"/>
+<circle class="mark" cx="86.3" cy="618.3" r="5.3"/>
+<circle class="mark" cx="100.9" cy="618.3" r="5.3"/>
+<circle class="mark" cx="115.5" cy="618.3" r="5.3"/>
+<circle class="mark" cx="130.1" cy="618.3" r="5.3"/>
+<circle class="mark" cx="144.7" cy="618.3" r="5.3"/>
+</g>
+<circle class="slot" cx="13.3" cy="632.9" r="5.3"/>
+<circle class="slot" cx="27.9" cy="632.9" r="5.3"/>
+<circle class="slot" cx="42.5" cy="632.9" r="5.3"/>
+<circle class="slot" cx="57.1" cy="632.9" r="5.3"/>
+<circle class="slot" cx="71.7" cy="632.9" r="5.3"/>
+<circle class="slot" cx="86.3" cy="632.9" r="5.3"/>
+<circle class="slot" cx="100.9" cy="632.9" r="5.3"/>
+<circle class="slot" cx="115.5" cy="632.9" r="5.3"/>
+<circle class="slot" cx="130.1" cy="632.9" r="5.3"/>
+<circle class="slot" cx="144.7" cy="632.9" r="5.3"/>
+<g id="marks-coverage-6" class="marks">
+<circle class="mark" cx="13.3" cy="632.9" r="5.3"/>
+<circle class="mark" cx="27.9" cy="632.9" r="5.3"/>
+<circle class="mark" cx="42.5" cy="632.9" r="5.3"/>
+<circle class="mark" cx="57.1" cy="632.9" r="5.3"/>
+<circle class="mark" cx="71.7" cy="632.9" r="5.3"/>
+<circle class="mark" cx="86.3" cy="632.9" r="5.3"/>
+<circle class="mark" cx="100.9" cy="632.9" r="5.3"/>
+<circle class="mark" cx="115.5" cy="632.9" r="5.3"/>
+<circle class="mark" cx="130.1" cy="632.9" r="5.3"/>
+<circle class="mark" cx="144.7" cy="632.9" r="5.3"/>
+</g>
+<circle class="slot" cx="13.3" cy="647.5" r="5.3"/>
+<circle class="slot" cx="27.9" cy="647.5" r="5.3"/>
+<circle class="slot" cx="42.5" cy="647.5" r="5.3"/>
+<circle class="slot" cx="57.1" cy="647.5" r="5.3"/>
+<circle class="slot" cx="71.7" cy="647.5" r="5.3"/>
+<circle class="slot" cx="86.3" cy="647.5" r="5.3"/>
+<circle class="slot" cx="100.9" cy="647.5" r="5.3"/>
+<circle class="slot" cx="115.5" cy="647.5" r="5.3"/>
+<circle class="slot" cx="130.1" cy="647.5" r="5.3"/>
+<circle class="slot" cx="144.7" cy="647.5" r="5.3"/>
+<g id="marks-coverage-7" class="marks">
+<circle class="mark" cx="13.3" cy="647.5" r="5.3"/>
+<circle class="mark" cx="27.9" cy="647.5" r="5.3"/>
+<circle class="mark" cx="42.5" cy="647.5" r="5.3"/>
+<circle class="mark" cx="57.1" cy="647.5" r="5.3"/>
+<circle class="mark" cx="71.7" cy="647.5" r="5.3"/>
+<circle class="mark" cx="86.3" cy="647.5" r="5.3"/>
+<circle class="mark" cx="100.9" cy="647.5" r="5.3"/>
+<circle class="mark" cx="115.5" cy="647.5" r="5.3"/>
+<circle class="mark" cx="130.1" cy="647.5" r="5.3"/>
+<circle class="mark" cx="144.7" cy="647.5" r="5.3"/>
+</g>
+<circle class="slot" cx="13.3" cy="662.1" r="5.3"/>
+<circle class="slot" cx="27.9" cy="662.1" r="5.3"/>
+<circle class="slot" cx="42.5" cy="662.1" r="5.3"/>
+<circle class="slot" cx="57.1" cy="662.1" r="5.3"/>
+<circle class="slot" cx="71.7" cy="662.1" r="5.3"/>
+<circle class="slot" cx="86.3" cy="662.1" r="5.3"/>
+<circle class="slot" cx="100.9" cy="662.1" r="5.3"/>
+<circle class="slot" cx="115.5" cy="662.1" r="5.3"/>
+<circle class="slot" cx="130.1" cy="662.1" r="5.3"/>
+<circle class="slot" cx="144.7" cy="662.1" r="5.3"/>
+<g id="marks-coverage-8" class="marks">
+<circle class="mark" cx="13.3" cy="662.1" r="5.3"/>
+<circle class="mark" cx="27.9" cy="662.1" r="5.3"/>
+<circle class="mark" cx="42.5" cy="662.1" r="5.3"/>
+<circle class="mark" cx="57.1" cy="662.1" r="5.3"/>
+<circle class="mark" cx="71.7" cy="662.1" r="5.3"/>
+<circle class="mark" cx="86.3" cy="662.1" r="5.3"/>
+<circle class="mark" cx="100.9" cy="662.1" r="5.3"/>
+<circle class="mark" cx="115.5" cy="662.1" r="5.3"/>
+<circle class="mark" cx="130.1" cy="662.1" r="5.3"/>
+<circle class="mark" cx="144.7" cy="662.1" r="5.3"/>
+</g>
+<circle class="slot" cx="13.3" cy="676.7" r="5.3"/>
+<circle class="slot" cx="27.9" cy="676.7" r="5.3"/>
+<circle class="slot" cx="42.5" cy="676.7" r="5.3"/>
+<circle class="slot" cx="57.1" cy="676.7" r="5.3"/>
+<circle class="slot" cx="71.7" cy="676.7" r="5.3"/>
+<circle class="slot" cx="86.3" cy="676.7" r="5.3"/>
+<circle class="slot" cx="100.9" cy="676.7" r="5.3"/>
+<circle class="slot" cx="115.5" cy="676.7" r="5.3"/>
+<circle class="slot" cx="130.1" cy="676.7" r="5.3"/>
+<circle class="slot" cx="144.7" cy="676.7" r="5.3"/>
+<text class="figure" transform="matrix(1 0 0 1 180.0 580.0)" dy="0.00em" text-anchor="start">&gt;90%</text>
+<text class="gain" transform="matrix(1 0 0 1 180.0 612.0)" dy="0.00em" text-anchor="start">Finastra · TotalEnergies</text>
+<text class="body" transform="matrix(1 0 0 1 180.0 634.0)" dy="0.00em" text-anchor="start">de couverture</text>
+<text class="body" transform="matrix(1 0 0 1 180.0 634.0)" dy="1.30em" text-anchor="start">de tests unitaires</text>
+</g>
+</svg>

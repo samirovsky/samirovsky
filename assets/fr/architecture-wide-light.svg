@@ -1,0 +1,223 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 882 356" width="882" height="356" role="img" aria-labelledby="t d">
+<title id="t">Architecture</title>
+<desc id="d">ADP: Identités et accès de plus de 50 000 utilisateurs (REST · Spring Boot). Finastra: Plateforme ouverte de services financiers (OpenAPI · Spring Boot · Axon · Azure). GRTgaz: Applications terrain migrées vers AWS (API Gateway · Spring Boot · DocumentDB · AWS). TotalEnergies: Produit IA de réduction des émissions (OpenAPI · Spring Boot · Cosmos DB · Databricks · Azure). GovStack: Signature électronique des États (Spring Boot · AWS). Tinubu: Plateforme d'assurance événementielle (Java 21 · Axon · Claude Code · Kubernetes). Mistral AI: Système multi-agents, IA on-premise (APISIX · Java · RAG · LangChain4j · Kubernetes).</desc>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans','PingFang SC','Microsoft YaHei','Noto Sans SC',Helvetica,Arial,sans-serif;font-size:12px;fill:#59636e;direction:ltr}
+.strong{font-size:14px;font-weight:600;fill:#1f2328}
+.big{font-size:26px;font-weight:700;fill:#1f2328}
+.figure{font-size:40px;font-weight:700;fill:#1f2328}
+.role{font-size:14px}
+.did{font-size:18px;fill:#1f2328}
+.body{font-size:13px;fill:#1f2328}
+.gain{font-size:14px;font-weight:600;fill:#b93815}
+.accent{fill:#b93815}
+.band{stroke:#ffffff;stroke-width:1.5}
+.veil{fill:#ffffff;opacity:0;rx:0}
+.node{fill:#ffffff;stroke:#1f2328;stroke-width:2}
+.head{fill:#b93815;stroke:#ffffff;stroke-width:3}
+.tick{fill:none;stroke:#aeb7c0}
+.span{stroke:#aeb7c0;stroke-width:3;stroke-linecap:round}
+.panel{fill:#f6f8fa;stroke:#aeb7c0}
+.lane{fill:#f6f8fa}
+.wire{fill:none;stroke:#aeb7c0;stroke-width:1.5}
+.hop{fill:none;stroke:#b93815;stroke-width:4;stroke-linecap:round;stroke-dasharray:22 300;opacity:0}
+.glow{fill:#b93815;fill-opacity:.12;stroke:#b93815;stroke-width:2;opacity:0}
+.slot{fill:#aeb7c0;opacity:.45}
+.mark{fill:#b93815}
+.scene{opacity:0}
+@media (prefers-reduced-motion:no-preference){
+@keyframes column-adp{0%{opacity:0}1.37%,12.91%{opacity:1}14.29%,100%{opacity:0}}
+#column-adp{animation:column-adp 18.2s linear infinite}
+@keyframes scene-adp{0%{opacity:0}1.37%,12.91%{opacity:1}14.29%,100%{opacity:0}}
+#scene-adp{animation:scene-adp 18.2s linear infinite}
+@keyframes column-finastra{0%,14.29%{opacity:0}15.66%,27.20%{opacity:1}28.57%,100%{opacity:0}}
+#column-finastra{animation:column-finastra 18.2s linear infinite}
+@keyframes scene-finastra{0%,14.29%{opacity:0}15.66%,27.20%{opacity:1}28.57%,100%{opacity:0}}
+#scene-finastra{animation:scene-finastra 18.2s linear infinite}
+@keyframes column-grtgaz{0%,28.57%{opacity:0}29.95%,41.48%{opacity:1}42.86%,100%{opacity:0}}
+#column-grtgaz{animation:column-grtgaz 18.2s linear infinite}
+@keyframes scene-grtgaz{0%,28.57%{opacity:0}29.95%,41.48%{opacity:1}42.86%,100%{opacity:0}}
+#scene-grtgaz{animation:scene-grtgaz 18.2s linear infinite}
+@keyframes column-totalenergies{0%,42.86%{opacity:0}44.23%,55.77%{opacity:1}57.14%,100%{opacity:0}}
+#column-totalenergies{animation:column-totalenergies 18.2s linear infinite}
+@keyframes scene-totalenergies{0%,42.86%{opacity:0}44.23%,55.77%{opacity:1}57.14%,100%{opacity:0}}
+#scene-totalenergies{animation:scene-totalenergies 18.2s linear infinite}
+@keyframes column-govstack{0%,57.14%{opacity:0}58.52%,70.05%{opacity:1}71.43%,100%{opacity:0}}
+#column-govstack{animation:column-govstack 18.2s linear infinite}
+@keyframes scene-govstack{0%,57.14%{opacity:0}58.52%,70.05%{opacity:1}71.43%,100%{opacity:0}}
+#scene-govstack{animation:scene-govstack 18.2s linear infinite}
+@keyframes column-tinubu{0%,71.43%{opacity:0}72.80%,84.34%{opacity:1}85.71%,100%{opacity:0}}
+#column-tinubu{animation:column-tinubu 18.2s linear infinite}
+@keyframes scene-tinubu{0%,71.43%{opacity:0}72.80%,84.34%{opacity:1}85.71%,100%{opacity:0}}
+#scene-tinubu{animation:scene-tinubu 18.2s linear infinite}
+@keyframes column-mistral{0%,85.71%{opacity:0}87.09%,98.63%{opacity:1}100%{opacity:0}}
+#column-mistral{animation:column-mistral 18.2s linear infinite}
+@keyframes scene-mistral{0%,85.71%{opacity:0}87.09%,98.63%{opacity:1}100%{opacity:0}}
+#scene-mistral{animation:scene-mistral 18.2s linear infinite}
+}
+</style>
+<g transform="matrix(1 0 0 1 0 0)">
+<rect fill="#c9d3dc" x="1.0" y="68.0" width="6.0" height="40.0" rx="3"/>
+<text class="strong" transform="matrix(1 0 0 1 16.0 93.0)" dy="0.00em" text-anchor="start">Front-end</text>
+<rect fill="#a3b8c9" x="1.0" y="116.0" width="6.0" height="40.0" rx="3"/>
+<text class="strong" transform="matrix(1 0 0 1 16.0 141.0)" dy="0.00em" text-anchor="start">API et identité</text>
+<rect fill="#7898ae" x="1.0" y="164.0" width="6.0" height="40.0" rx="3"/>
+<text class="strong" transform="matrix(1 0 0 1 16.0 189.0)" dy="0.00em" text-anchor="start">Services</text>
+<rect fill="#4b7590" x="1.0" y="212.0" width="6.0" height="40.0" rx="3"/>
+<text class="strong" transform="matrix(1 0 0 1 16.0 237.0)" dy="0.00em" text-anchor="start">Données, événements</text>
+<rect fill="#e39b78" x="1.0" y="260.0" width="6.0" height="40.0" rx="3"/>
+<text class="strong" transform="matrix(1 0 0 1 16.0 285.0)" dy="0.00em" text-anchor="start">IA</text>
+<rect fill="#b93815" x="1.0" y="308.0" width="6.0" height="40.0" rx="3"/>
+<text class="strong" transform="matrix(1 0 0 1 16.0 333.0)" dy="0.00em" text-anchor="start">Plateforme</text>
+<text class="strong" transform="matrix(1 0 0 1 194.5 54.0)" dy="0.00em" text-anchor="middle">ADP</text>
+<rect class="panel" x="145.0" y="67.0" width="99.0" height="42.0" rx="6"/>
+<rect fill="#c9d3dc" x="145.0" y="67.0" width="5.0" height="42.0" rx="3"/>
+<text class="name" transform="matrix(1 0 0 1 196.5 92.0)" dy="0.00em" text-anchor="middle">Angular</text>
+<rect class="panel" x="145.0" y="115.0" width="99.0" height="42.0" rx="6"/>
+<rect fill="#a3b8c9" x="145.0" y="115.0" width="5.0" height="42.0" rx="3"/>
+<text class="name" transform="matrix(1 0 0 1 196.5 140.0)" dy="0.00em" text-anchor="middle">REST</text>
+<rect class="panel" x="145.0" y="163.0" width="99.0" height="42.0" rx="6"/>
+<rect fill="#7898ae" x="145.0" y="163.0" width="5.0" height="42.0" rx="3"/>
+<text class="name" transform="matrix(1 0 0 1 196.5 188.0)" dy="0.00em" text-anchor="middle">Spring Boot</text>
+<circle class="slot" cx="194.5" cy="232.0" r="2.0"/>
+<circle class="slot" cx="194.5" cy="280.0" r="2.0"/>
+<circle class="slot" cx="194.5" cy="328.0" r="2.0"/>
+<rect id="column-adp" class="glow" x="142.0" y="36.0" width="105.0" height="318.0" rx="6"/>
+<g id="scene-adp" class="scene">
+<text class="did" transform="matrix(1 0 0 1 4.0 22.0)" dy="0.00em" text-anchor="start">Identités et accès de plus de 50 000 utilisateurs</text>
+</g>
+<text class="strong" transform="matrix(1 0 0 1 299.5 54.0)" dy="0.00em" text-anchor="middle">Finastra</text>
+<circle class="slot" cx="299.5" cy="88.0" r="2.0"/>
+<rect class="panel" x="250.0" y="115.0" width="99.0" height="42.0" rx="6"/>
+<rect fill="#a3b8c9" x="250.0" y="115.0" width="5.0" height="42.0" rx="3"/>
+<text class="name" transform="matrix(1 0 0 1 301.5 140.0)" dy="0.00em" text-anchor="middle">OpenAPI</text>
+<rect class="panel" x="250.0" y="163.0" width="99.0" height="42.0" rx="6"/>
+<rect fill="#7898ae" x="250.0" y="163.0" width="5.0" height="42.0" rx="3"/>
+<text class="name" transform="matrix(1 0 0 1 301.5 188.0)" dy="0.00em" text-anchor="middle">Spring Boot</text>
+<rect class="panel" x="250.0" y="211.0" width="99.0" height="42.0" rx="6"/>
+<rect fill="#4b7590" x="250.0" y="211.0" width="5.0" height="42.0" rx="3"/>
+<text class="name" transform="matrix(1 0 0 1 301.5 228.0)" dy="0.00em" text-anchor="middle">Axon</text>
+<text class="name" transform="matrix(1 0 0 1 301.5 228.0)" dy="1.30em" text-anchor="middle">MongoDB</text>
+<circle class="slot" cx="299.5" cy="280.0" r="2.0"/>
+<rect class="panel" x="250.0" y="307.0" width="99.0" height="42.0" rx="6"/>
+<rect fill="#b93815" x="250.0" y="307.0" width="5.0" height="42.0" rx="3"/>
+<text class="name" transform="matrix(1 0 0 1 301.5 324.0)" dy="0.00em" text-anchor="middle">Azure</text>
+<text class="name" transform="matrix(1 0 0 1 301.5 324.0)" dy="1.30em" text-anchor="middle">Kubernetes</text>
+<rect id="column-finastra" class="glow" x="247.0" y="36.0" width="105.0" height="318.0" rx="6"/>
+<g id="scene-finastra" class="scene">
+<text class="did" transform="matrix(1 0 0 1 4.0 22.0)" dy="0.00em" text-anchor="start">Plateforme ouverte de services financiers</text>
+</g>
+<text class="strong" transform="matrix(1 0 0 1 404.5 54.0)" dy="0.00em" text-anchor="middle">GRTgaz</text>
+<rect class="panel" x="355.0" y="67.0" width="99.0" height="42.0" rx="6"/>
+<rect fill="#c9d3dc" x="355.0" y="67.0" width="5.0" height="42.0" rx="3"/>
+<text class="name" transform="matrix(1 0 0 1 406.5 84.0)" dy="0.00em" text-anchor="middle">Angular</text>
+<text class="name" transform="matrix(1 0 0 1 406.5 84.0)" dy="1.30em" text-anchor="middle">Ionic</text>
+<rect class="panel" x="355.0" y="115.0" width="99.0" height="42.0" rx="6"/>
+<rect fill="#a3b8c9" x="355.0" y="115.0" width="5.0" height="42.0" rx="3"/>
+<text class="name" transform="matrix(1 0 0 1 406.5 132.0)" dy="0.00em" text-anchor="middle">API Gateway</text>
+<text class="name" transform="matrix(1 0 0 1 406.5 132.0)" dy="1.30em" text-anchor="middle">SSO</text>
+<rect class="panel" x="355.0" y="163.0" width="99.0" height="42.0" rx="6"/>
+<rect fill="#7898ae" x="355.0" y="163.0" width="5.0" height="42.0" rx="3"/>
+<text class="name" transform="matrix(1 0 0 1 406.5 188.0)" dy="0.00em" text-anchor="middle">Spring Boot</text>
+<rect class="panel" x="355.0" y="211.0" width="99.0" height="42.0" rx="6"/>
+<rect fill="#4b7590" x="355.0" y="211.0" width="5.0" height="42.0" rx="3"/>
+<text class="name" transform="matrix(1 0 0 1 406.5 236.0)" dy="0.00em" text-anchor="middle">DocumentDB</text>
+<circle class="slot" cx="404.5" cy="280.0" r="2.0"/>
+<rect class="panel" x="355.0" y="307.0" width="99.0" height="42.0" rx="6"/>
+<rect fill="#b93815" x="355.0" y="307.0" width="5.0" height="42.0" rx="3"/>
+<text class="name" transform="matrix(1 0 0 1 406.5 324.0)" dy="0.00em" text-anchor="middle">AWS</text>
+<text class="name" transform="matrix(1 0 0 1 406.5 324.0)" dy="1.30em" text-anchor="middle">Kubernetes</text>
+<rect id="column-grtgaz" class="glow" x="352.0" y="36.0" width="105.0" height="318.0" rx="6"/>
+<g id="scene-grtgaz" class="scene">
+<text class="did" transform="matrix(1 0 0 1 4.0 22.0)" dy="0.00em" text-anchor="start">Applications terrain migrées vers AWS</text>
+</g>
+<text class="strong" transform="matrix(1 0 0 1 509.5 54.0)" dy="0.00em" text-anchor="middle">TotalEnergies</text>
+<rect class="panel" x="460.0" y="67.0" width="99.0" height="42.0" rx="6"/>
+<rect fill="#c9d3dc" x="460.0" y="67.0" width="5.0" height="42.0" rx="3"/>
+<text class="name" transform="matrix(1 0 0 1 511.5 92.0)" dy="0.00em" text-anchor="middle">Angular</text>
+<rect class="panel" x="460.0" y="115.0" width="99.0" height="42.0" rx="6"/>
+<rect fill="#a3b8c9" x="460.0" y="115.0" width="5.0" height="42.0" rx="3"/>
+<text class="name" transform="matrix(1 0 0 1 511.5 140.0)" dy="0.00em" text-anchor="middle">OpenAPI</text>
+<rect class="panel" x="460.0" y="163.0" width="99.0" height="42.0" rx="6"/>
+<rect fill="#7898ae" x="460.0" y="163.0" width="5.0" height="42.0" rx="3"/>
+<text class="name" transform="matrix(1 0 0 1 511.5 180.0)" dy="0.00em" text-anchor="middle">Spring Boot</text>
+<text class="name" transform="matrix(1 0 0 1 511.5 180.0)" dy="1.30em" text-anchor="middle">Python</text>
+<rect class="panel" x="460.0" y="211.0" width="99.0" height="42.0" rx="6"/>
+<rect fill="#4b7590" x="460.0" y="211.0" width="5.0" height="42.0" rx="3"/>
+<text class="name" transform="matrix(1 0 0 1 511.5 236.0)" dy="0.00em" text-anchor="middle">Cosmos DB</text>
+<rect class="panel" x="460.0" y="259.0" width="99.0" height="42.0" rx="6"/>
+<rect fill="#e39b78" x="460.0" y="259.0" width="5.0" height="42.0" rx="3"/>
+<text class="name" transform="matrix(1 0 0 1 511.5 284.0)" dy="0.00em" text-anchor="middle">Databricks</text>
+<rect class="panel" x="460.0" y="307.0" width="99.0" height="42.0" rx="6"/>
+<rect fill="#b93815" x="460.0" y="307.0" width="5.0" height="42.0" rx="3"/>
+<text class="name" transform="matrix(1 0 0 1 511.5 324.0)" dy="0.00em" text-anchor="middle">Azure</text>
+<text class="name" transform="matrix(1 0 0 1 511.5 324.0)" dy="1.30em" text-anchor="middle">Terraform</text>
+<rect id="column-totalenergies" class="glow" x="457.0" y="36.0" width="105.0" height="318.0" rx="6"/>
+<g id="scene-totalenergies" class="scene">
+<text class="did" transform="matrix(1 0 0 1 4.0 22.0)" dy="0.00em" text-anchor="start">Produit IA de réduction des émissions</text>
+</g>
+<text class="strong" transform="matrix(1 0 0 1 614.5 54.0)" dy="0.00em" text-anchor="middle">GovStack</text>
+<circle class="slot" cx="614.5" cy="88.0" r="2.0"/>
+<circle class="slot" cx="614.5" cy="136.0" r="2.0"/>
+<rect class="panel" x="565.0" y="163.0" width="99.0" height="42.0" rx="6"/>
+<rect fill="#7898ae" x="565.0" y="163.0" width="5.0" height="42.0" rx="3"/>
+<text class="name" transform="matrix(1 0 0 1 616.5 180.0)" dy="0.00em" text-anchor="middle">Spring Boot</text>
+<text class="name" transform="matrix(1 0 0 1 616.5 180.0)" dy="1.30em" text-anchor="middle">SoftHSM</text>
+<circle class="slot" cx="614.5" cy="232.0" r="2.0"/>
+<circle class="slot" cx="614.5" cy="280.0" r="2.0"/>
+<rect class="panel" x="565.0" y="307.0" width="99.0" height="42.0" rx="6"/>
+<rect fill="#b93815" x="565.0" y="307.0" width="5.0" height="42.0" rx="3"/>
+<text class="name" transform="matrix(1 0 0 1 616.5 324.0)" dy="0.00em" text-anchor="middle">AWS</text>
+<text class="name" transform="matrix(1 0 0 1 616.5 324.0)" dy="1.30em" text-anchor="middle">CloudHSM</text>
+<rect id="column-govstack" class="glow" x="562.0" y="36.0" width="105.0" height="318.0" rx="6"/>
+<g id="scene-govstack" class="scene">
+<text class="did" transform="matrix(1 0 0 1 4.0 22.0)" dy="0.00em" text-anchor="start">Signature électronique des États</text>
+</g>
+<text class="strong" transform="matrix(1 0 0 1 719.5 54.0)" dy="0.00em" text-anchor="middle">Tinubu</text>
+<circle class="slot" cx="719.5" cy="88.0" r="2.0"/>
+<circle class="slot" cx="719.5" cy="136.0" r="2.0"/>
+<rect class="panel" x="670.0" y="163.0" width="99.0" height="42.0" rx="6"/>
+<rect fill="#7898ae" x="670.0" y="163.0" width="5.0" height="42.0" rx="3"/>
+<text class="name" transform="matrix(1 0 0 1 721.5 180.0)" dy="0.00em" text-anchor="middle">Java 21</text>
+<text class="name" transform="matrix(1 0 0 1 721.5 180.0)" dy="1.30em" text-anchor="middle">Spring Boot</text>
+<rect class="panel" x="670.0" y="211.0" width="99.0" height="42.0" rx="6"/>
+<rect fill="#4b7590" x="670.0" y="211.0" width="5.0" height="42.0" rx="3"/>
+<text class="name" transform="matrix(1 0 0 1 721.5 236.0)" dy="0.00em" text-anchor="middle">Axon</text>
+<rect class="panel" x="670.0" y="259.0" width="99.0" height="42.0" rx="6"/>
+<rect fill="#e39b78" x="670.0" y="259.0" width="5.0" height="42.0" rx="3"/>
+<text class="name" transform="matrix(1 0 0 1 721.5 284.0)" dy="0.00em" text-anchor="middle">Claude Code</text>
+<rect class="panel" x="670.0" y="307.0" width="99.0" height="42.0" rx="6"/>
+<rect fill="#b93815" x="670.0" y="307.0" width="5.0" height="42.0" rx="3"/>
+<text class="name" transform="matrix(1 0 0 1 721.5 324.0)" dy="0.00em" text-anchor="middle">Kubernetes</text>
+<text class="name" transform="matrix(1 0 0 1 721.5 324.0)" dy="1.30em" text-anchor="middle">ArgoCD</text>
+<rect id="column-tinubu" class="glow" x="667.0" y="36.0" width="105.0" height="318.0" rx="6"/>
+<g id="scene-tinubu" class="scene">
+<text class="did" transform="matrix(1 0 0 1 4.0 22.0)" dy="0.00em" text-anchor="start">Plateforme d'assurance événementielle</text>
+</g>
+<text class="strong" transform="matrix(1 0 0 1 824.5 54.0)" dy="0.00em" text-anchor="middle">Mistral AI</text>
+<circle class="slot" cx="824.5" cy="88.0" r="2.0"/>
+<rect class="panel" x="775.0" y="115.0" width="99.0" height="42.0" rx="6"/>
+<rect fill="#a3b8c9" x="775.0" y="115.0" width="5.0" height="42.0" rx="3"/>
+<text class="name" transform="matrix(1 0 0 1 826.5 132.0)" dy="0.00em" text-anchor="middle">APISIX</text>
+<text class="name" transform="matrix(1 0 0 1 826.5 132.0)" dy="1.30em" text-anchor="middle">Keycloak</text>
+<rect class="panel" x="775.0" y="163.0" width="99.0" height="42.0" rx="6"/>
+<rect fill="#7898ae" x="775.0" y="163.0" width="5.0" height="42.0" rx="3"/>
+<text class="name" transform="matrix(1 0 0 1 826.5 180.0)" dy="0.00em" text-anchor="middle">Java</text>
+<text class="name" transform="matrix(1 0 0 1 826.5 180.0)" dy="1.30em" text-anchor="middle">Spring AI</text>
+<rect class="panel" x="775.0" y="211.0" width="99.0" height="42.0" rx="6"/>
+<rect fill="#4b7590" x="775.0" y="211.0" width="5.0" height="42.0" rx="3"/>
+<text class="name" transform="matrix(1 0 0 1 826.5 236.0)" dy="0.00em" text-anchor="middle">RAG</text>
+<rect class="panel" x="775.0" y="259.0" width="99.0" height="42.0" rx="6"/>
+<rect fill="#e39b78" x="775.0" y="259.0" width="5.0" height="42.0" rx="3"/>
+<text class="name" transform="matrix(1 0 0 1 826.5 276.0)" dy="0.00em" text-anchor="middle">LangChain4j</text>
+<text class="name" transform="matrix(1 0 0 1 826.5 276.0)" dy="1.30em" text-anchor="middle">AI Studio</text>
+<rect class="panel" x="775.0" y="307.0" width="99.0" height="42.0" rx="6"/>
+<rect fill="#b93815" x="775.0" y="307.0" width="5.0" height="42.0" rx="3"/>
+<text class="name" transform="matrix(1 0 0 1 826.5 324.0)" dy="0.00em" text-anchor="middle">Kubernetes</text>
+<text class="name" transform="matrix(1 0 0 1 826.5 324.0)" dy="1.30em" text-anchor="middle">Helm</text>
+<rect id="column-mistral" class="glow" x="772.0" y="36.0" width="105.0" height="318.0" rx="6"/>
+<g id="scene-mistral" class="scene">
+<text class="did" transform="matrix(1 0 0 1 4.0 22.0)" dy="0.00em" text-anchor="start">Système multi-agents, IA on-premise</text>
+</g>
+</g>
+</svg>

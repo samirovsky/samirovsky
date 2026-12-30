@@ -2,12 +2,20 @@
 
 I'm a technical lead and software engineer, augmented by AI. I lead teams that build large-scale Java systems, and I bring AI agents into the way they work.
 
+<!-- career:start -->
+<p><kbd>&nbsp;<b>● Growth</b>&nbsp;</kbd> <a href="views/en/architecture.md"><kbd>&nbsp;Architecture&nbsp;</kbd></a> <a href="views/en/impact.md"><kbd>&nbsp;Impact&nbsp;</kbd></a> <a href="views/en/workflow.md"><kbd>&nbsp;AI workflow&nbsp;</kbd></a></p>
+
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/career-narrow-dark.svg">
-  <source media="(max-width: 600px)" srcset="assets/career-narrow-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/career-wide-dark.svg">
-  <img alt="Animated chart of my career. Six skills grow with each step from INSAT to Mistral AI: science, engineering, quality, architecture, leadership and AI engineering. The steps are listed below the chart." src="assets/career-wide-light.svg">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/en/growth-narrow-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/en/growth-narrow-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/en/growth-wide-dark.svg">
+  <img alt="Growth. A band grows each time a step builds that skill." src="assets/en/growth-wide-light.svg">
 </picture>
+
+<p><kbd>&nbsp;<b>● English</b>&nbsp;</kbd> <a href="views/fr/growth.md"><kbd>&nbsp;Français&nbsp;</kbd></a> <a href="views/ar/growth.md"><kbd>&nbsp;العربية&nbsp;</kbd></a> <a href="views/zh/growth.md"><kbd>&nbsp;中文&nbsp;</kbd></a></p>
+
+<sub>A band grows each time a step builds that skill.</sub>
+<!-- career:end -->
 
 <details>
 <summary><b>See every step</b></summary>
@@ -29,7 +37,7 @@ I'm a technical lead and software engineer, augmented by AI. I lead teams that b
 | 2025 | **Tinubu**<br>Interim tech lead | Event-driven insurance platform, designed from scratch | Claude Code in a squad |
 | Today | **Mistral AI**<br>Senior software and AI engineer | Multi-agent system in Java; technical lead for on-premise architecture | Agents, RAG, on-premise AI |
 
-A band grows each time a step builds that skill. The chart is drawn by [a small Java program](assets/Career.java).
+The diagrams are drawn by [a small Java program](src/main/java/io/github/samirovsky/career).
 
 </details>
 

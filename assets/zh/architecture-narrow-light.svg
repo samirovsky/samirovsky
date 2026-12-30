@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 686" width="380" height="686" role="img" aria-labelledby="t d">
+<title id="t">架构</title>
+<desc id="d">ADP: 5 万多用户的身份与访问管理 (REST · Spring Boot). Finastra: 开放式金融服务平台 (OpenAPI · Spring Boot · Axon · Azure). GRTgaz: 现场应用迁移至 AWS (API Gateway · Spring Boot · DocumentDB · AWS). TotalEnergies: 用于减排的 AI 产品 (OpenAPI · Spring Boot · Cosmos DB · Databricks · Azure). GovStack: 政府电子签名 (Spring Boot · AWS). Tinubu: 事件驱动的保险平台 (Java 21 · Axon · Claude Code · Kubernetes). Mistral AI: 多智能体系统与本地部署 AI (APISIX · Java · RAG · LangChain4j · Kubernetes).</desc>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans','PingFang SC','Microsoft YaHei','Noto Sans SC',Helvetica,Arial,sans-serif;font-size:12px;fill:#59636e;direction:ltr}
+.strong{font-size:14px;font-weight:600;fill:#1f2328}
+.big{font-size:26px;font-weight:700;fill:#1f2328}
+.figure{font-size:40px;font-weight:700;fill:#1f2328}
+.role{font-size:14px}
+.did{font-size:18px;fill:#1f2328}
+.body{font-size:13px;fill:#1f2328}
+.gain{font-size:14px;font-weight:600;fill:#b93815}
+.accent{fill:#b93815}
+.band{stroke:#ffffff;stroke-width:1.5}
+.veil{fill:#ffffff;opacity:0;rx:0}
+.node{fill:#ffffff;stroke:#1f2328;stroke-width:2}
+.head{fill:#b93815;stroke:#ffffff;stroke-width:3}
+.tick{fill:none;stroke:#aeb7c0}
+.span{stroke:#aeb7c0;stroke-width:3;stroke-linecap:round}
+.panel{fill:#f6f8fa;stroke:#aeb7c0}
+.lane{fill:#f6f8fa}
+.wire{fill:none;stroke:#aeb7c0;stroke-width:1.5}
+.hop{fill:none;stroke:#b93815;stroke-width:4;stroke-linecap:round;stroke-dasharray:22 300;opacity:0}
+.glow{fill:#b93815;fill-opacity:.12;stroke:#b93815;stroke-width:2;opacity:0}
+.slot{fill:#aeb7c0;opacity:.45}
+.mark{fill:#b93815}
+.scene{opacity:0}
+@media (prefers-reduced-motion:no-preference){
+@keyframes row-adp{0%{opacity:0}1.37%,12.91%{opacity:1}14.29%,100%{opacity:0}}
+#row-adp{animation:row-adp 18.2s linear infinite}
+@keyframes row-finastra{0%,14.29%{opacity:0}15.66%,27.20%{opacity:1}28.57%,100%{opacity:0}}
+#row-finastra{animation:row-finastra 18.2s linear infinite}
+@keyframes row-grtgaz{0%,28.57%{opacity:0}29.95%,41.48%{opacity:1}42.86%,100%{opacity:0}}
+#row-grtgaz{animation:row-grtgaz 18.2s linear infinite}
+@keyframes row-totalenergies{0%,42.86%{opacity:0}44.23%,55.77%{opacity:1}57.14%,100%{opacity:0}}
+#row-totalenergies{animation:row-totalenergies 18.2s linear infinite}
+@keyframes row-govstack{0%,57.14%{opacity:0}58.52%,70.05%{opacity:1}71.43%,100%{opacity:0}}
+#row-govstack{animation:row-govstack 18.2s linear infinite}
+@keyframes row-tinubu{0%,71.43%{opacity:0}72.80%,84.34%{opacity:1}85.71%,100%{opacity:0}}
+#row-tinubu{animation:row-tinubu 18.2s linear infinite}
+@keyframes row-mistral{0%,85.71%{opacity:0}87.09%,98.63%{opacity:1}100%{opacity:0}}
+#row-mistral{animation:row-mistral 18.2s linear infinite}
+}
+</style>
+<g transform="matrix(1 0 0 1 0 0)">
+<rect id="row-adp" class="glow" x="1.0" y="1.0" width="378.0" height="76.0" rx="6"/>
+<text class="strong" transform="matrix(1 0 0 1 12.0 24.0)" dy="0.00em" text-anchor="start">ADP</text>
+<text class="body" transform="matrix(1 0 0 1 12.0 44.0)" dy="0.00em" text-anchor="start">5 万多用户的身份与访问管理</text>
+<text class="name" transform="matrix(1 0 0 1 12.0 64.0)" dy="0.00em" text-anchor="start">REST · Spring Boot</text>
+<rect fill="#c9d3dc" x="238.0" y="11.0" width="16.0" height="16.0" rx="3"/>
+<rect fill="#a3b8c9" x="260.0" y="11.0" width="16.0" height="16.0" rx="3"/>
+<rect fill="#7898ae" x="282.0" y="11.0" width="16.0" height="16.0" rx="3"/>
+<circle class="slot" cx="312.0" cy="19.0" r="2.0"/>
+<circle class="slot" cx="334.0" cy="19.0" r="2.0"/>
+<circle class="slot" cx="356.0" cy="19.0" r="2.0"/>
+<rect id="row-finastra" class="glow" x="1.0" y="83.0" width="378.0" height="76.0" rx="6"/>
+<text class="strong" transform="matrix(1 0 0 1 12.0 106.0)" dy="0.00em" text-anchor="start">Finastra</text>
+<text class="body" transform="matrix(1 0 0 1 12.0 126.0)" dy="0.00em" text-anchor="start">开放式金融服务平台</text>
+<text class="name" transform="matrix(1 0 0 1 12.0 146.0)" dy="0.00em" text-anchor="start">OpenAPI · Spring Boot · Axon · Azure</text>
+<circle class="slot" cx="246.0" cy="101.0" r="2.0"/>
+<rect fill="#a3b8c9" x="260.0" y="93.0" width="16.0" height="16.0" rx="3"/>
+<rect fill="#7898ae" x="282.0" y="93.0" width="16.0" height="16.0" rx="3"/>
+<rect fill="#4b7590" x="304.0" y="93.0" width="16.0" height="16.0" rx="3"/>
+<circle class="slot" cx="334.0" cy="101.0" r="2.0"/>
+<rect fill="#b93815" x="348.0" y="93.0" width="16.0" height="16.0" rx="3"/>
+<rect id="row-grtgaz" class="glow" x="1.0" y="165.0" width="378.0" height="76.0" rx="6"/>
+<text class="strong" transform="matrix(1 0 0 1 12.0 188.0)" dy="0.00em" text-anchor="start">GRTgaz</text>
+<text class="body" transform="matrix(1 0 0 1 12.0 208.0)" dy="0.00em" text-anchor="start">现场应用迁移至 AWS</text>
+<text class="name" transform="matrix(1 0 0 1 12.0 228.0)" dy="0.00em" text-anchor="start">API Gateway · Spring Boot · DocumentDB · AWS</text>
+<rect fill="#c9d3dc" x="238.0" y="175.0" width="16.0" height="16.0" rx="3"/>
+<rect fill="#a3b8c9" x="260.0" y="175.0" width="16.0" height="16.0" rx="3"/>
+<rect fill="#7898ae" x="282.0" y="175.0" width="16.0" height="16.0" rx="3"/>
+<rect fill="#4b7590" x="304.0" y="175.0" width="16.0" height="16.0" rx="3"/>
+<circle class="slot" cx="334.0" cy="183.0" r="2.0"/>
+<rect fill="#b93815" x="348.0" y="175.0" width="16.0" height="16.0" rx="3"/>
+<rect id="row-totalenergies" class="glow" x="1.0" y="247.0" width="378.0" height="76.0" rx="6"/>
+<text class="strong" transform="matrix(1 0 0 1 12.0 270.0)" dy="0.00em" text-anchor="start">TotalEnergies</text>
+<text class="body" transform="matrix(1 0 0 1 12.0 290.0)" dy="0.00em" text-anchor="start">用于减排的 AI 产品</text>
+<text class="name" transform="matrix(1 0 0 1 12.0 310.0)" dy="0.00em" text-anchor="start">OpenAPI · Spring Boot · Cosmos DB · Databricks · Azure</text>
+<rect fill="#c9d3dc" x="238.0" y="257.0" width="16.0" height="16.0" rx="3"/>
+<rect fill="#a3b8c9" x="260.0" y="257.0" width="16.0" height="16.0" rx="3"/>
+<rect fill="#7898ae" x="282.0" y="257.0" width="16.0" height="16.0" rx="3"/>
+<rect fill="#4b7590" x="304.0" y="257.0" width="16.0" height="16.0" rx="3"/>
+<rect fill="#e39b78" x="326.0" y="257.0" width="16.0" height="16.0" rx="3"/>
+<rect fill="#b93815" x="348.0" y="257.0" width="16.0" height="16.0" rx="3"/>
+<rect id="row-govstack" class="glow" x="1.0" y="329.0" width="378.0" height="76.0" rx="6"/>
+<text class="strong" transform="matrix(1 0 0 1 12.0 352.0)" dy="0.00em" text-anchor="start">GovStack</text>
+<text class="body" transform="matrix(1 0 0 1 12.0 372.0)" dy="0.00em" text-anchor="start">政府电子签名</text>
+<text class="name" transform="matrix(1 0 0 1 12.0 392.0)" dy="0.00em" text-anchor="start">Spring Boot · AWS</text>
+<circle class="slot" cx="246.0" cy="347.0" r="2.0"/>
+<circle class="slot" cx="268.0" cy="347.0" r="2.0"/>
+<rect fill="#7898ae" x="282.0" y="339.0" width="16.0" height="16.0" rx="3"/>
+<circle class="slot" cx="312.0" cy="347.0" r="2.0"/>
+<circle class="slot" cx="334.0" cy="347.0" r="2.0"/>
+<rect fill="#b93815" x="348.0" y="339.0" width="16.0" height="16.0" rx="3"/>
+<rect id="row-tinubu" class="glow" x="1.0" y="411.0" width="378.0" height="76.0" rx="6"/>
+<text class="strong" transform="matrix(1 0 0 1 12.0 434.0)" dy="0.00em" text-anchor="start">Tinubu</text>
+<text class="body" transform="matrix(1 0 0 1 12.0 454.0)" dy="0.00em" text-anchor="start">事件驱动的保险平台</text>
+<text class="name" transform="matrix(1 0 0 1 12.0 474.0)" dy="0.00em" text-anchor="start">Java 21 · Axon · Claude Code · Kubernetes</text>
+<circle class="slot" cx="246.0" cy="429.0" r="2.0"/>
+<circle class="slot" cx="268.0" cy="429.0" r="2.0"/>
+<rect fill="#7898ae" x="282.0" y="421.0" width="16.0" height="16.0" rx="3"/>
+<rect fill="#4b7590" x="304.0" y="421.0" width="16.0" height="16.0" rx="3"/>
+<rect fill="#e39b78" x="326.0" y="421.0" width="16.0" height="16.0" rx="3"/>
+<rect fill="#b93815" x="348.0" y="421.0" width="16.0" height="16.0" rx="3"/>
+<rect id="row-mistral" class="glow" x="1.0" y="493.0" width="378.0" height="76.0" rx="6"/>
+<text class="strong" transform="matrix(1 0 0 1 12.0 516.0)" dy="0.00em" text-anchor="start">Mistral AI</text>
+<text class="body" transform="matrix(1 0 0 1 12.0 536.0)" dy="0.00em" text-anchor="start">多智能体系统与本地部署 AI</text>
+<text class="name" transform="matrix(1 0 0 1 12.0 556.0)" dy="0.00em" text-anchor="start">APISIX · Java · RAG · LangChain4j · Kubernetes</text>
+<circle class="slot" cx="246.0" cy="511.0" r="2.0"/>
+<rect fill="#a3b8c9" x="260.0" y="503.0" width="16.0" height="16.0" rx="3"/>
+<rect fill="#7898ae" x="282.0" y="503.0" width="16.0" height="16.0" rx="3"/>
+<rect fill="#4b7590" x="304.0" y="503.0" width="16.0" height="16.0" rx="3"/>
+<rect fill="#e39b78" x="326.0" y="503.0" width="16.0" height="16.0" rx="3"/>
+<rect fill="#b93815" x="348.0" y="503.0" width="16.0" height="16.0" rx="3"/>
+<rect fill="#c9d3dc" x="12.0" y="593.0" width="16.0" height="16.0" rx="3"/>
+<text class="body" transform="matrix(1 0 0 1 36.0 606.0)" dy="0.00em" text-anchor="start">前端</text>
+<rect fill="#a3b8c9" x="198.0" y="593.0" width="16.0" height="16.0" rx="3"/>
+<text class="body" transform="matrix(1 0 0 1 222.0 606.0)" dy="0.00em" text-anchor="start">API 与身份</text>
+<rect fill="#7898ae" x="12.0" y="623.0" width="16.0" height="16.0" rx="3"/>
+<text class="body" transform="matrix(1 0 0 1 36.0 636.0)" dy="0.00em" text-anchor="start">服务</text>
+<rect fill="#4b7590" x="198.0" y="623.0" width="16.0" height="16.0" rx="3"/>
+<text class="body" transform="matrix(1 0 0 1 222.0 636.0)" dy="0.00em" text-anchor="start">数据与事件</text>
+<rect fill="#e39b78" x="12.0" y="653.0" width="16.0" height="16.0" rx="3"/>
+<text class="body" transform="matrix(1 0 0 1 36.0 666.0)" dy="0.00em" text-anchor="start">AI</text>
+<rect fill="#b93815" x="198.0" y="653.0" width="16.0" height="16.0" rx="3"/>
+<text class="body" transform="matrix(1 0 0 1 222.0 666.0)" dy="0.00em" text-anchor="start">平台</text>
+</g>
+</svg>

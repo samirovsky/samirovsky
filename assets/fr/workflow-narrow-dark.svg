@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 548" width="380" height="548" role="img" aria-labelledby="t d">
+<title id="t">Travail avec l'IA</title>
+<desc id="d">Équipe: Concevoir l'architecture. Agents IA: Rédiger specs, code et tests. Pipeline CI: Vérifier le contrat API. Agents IA: Relire code et docs. Équipe: Valider le changement. Pipeline CI: Déployer.</desc>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans','PingFang SC','Microsoft YaHei','Noto Sans SC',Helvetica,Arial,sans-serif;font-size:12px;fill:#9198a1;direction:ltr}
+.strong{font-size:14px;font-weight:600;fill:#f0f6fc}
+.big{font-size:26px;font-weight:700;fill:#f0f6fc}
+.figure{font-size:40px;font-weight:700;fill:#f0f6fc}
+.role{font-size:14px}
+.did{font-size:18px;fill:#f0f6fc}
+.body{font-size:13px;fill:#f0f6fc}
+.gain{font-size:14px;font-weight:600;fill:#ff9a5c}
+.accent{fill:#ff9a5c}
+.band{stroke:#0d1117;stroke-width:1.5}
+.veil{fill:#0d1117;opacity:0;rx:0}
+.node{fill:#0d1117;stroke:#f0f6fc;stroke-width:2}
+.head{fill:#ff9a5c;stroke:#0d1117;stroke-width:3}
+.tick{fill:none;stroke:#4a525c}
+.span{stroke:#4a525c;stroke-width:3;stroke-linecap:round}
+.panel{fill:#151b23;stroke:#4a525c}
+.lane{fill:#151b23}
+.wire{fill:none;stroke:#4a525c;stroke-width:1.5}
+.hop{fill:none;stroke:#ff9a5c;stroke-width:4;stroke-linecap:round;stroke-dasharray:22 300;opacity:0}
+.glow{fill:#ff9a5c;fill-opacity:.12;stroke:#ff9a5c;stroke-width:2;opacity:0}
+.slot{fill:#4a525c;opacity:.45}
+.mark{fill:#ff9a5c}
+.scene{opacity:0}
+@media (prefers-reduced-motion:no-preference){
+@keyframes glow-design{0%{opacity:0}2.08%,14.58%{opacity:1}16.67%,100%{opacity:0}}
+#glow-design{animation:glow-design 12.0s linear infinite}
+@keyframes hop-draft{0%,16.67%{opacity:0;stroke-dashoffset:22}16.68%{opacity:1;stroke-dashoffset:22}23.33%{opacity:1;stroke-dashoffset:-100}23.34%,100%{opacity:0;stroke-dashoffset:-100}}
+#hop-draft{animation:hop-draft 12.0s linear infinite}
+@keyframes glow-draft{0%,23.33%{opacity:0}25.42%,31.25%{opacity:1}33.33%,100%{opacity:0}}
+#glow-draft{animation:glow-draft 12.0s linear infinite}
+@keyframes hop-check{0%,33.33%{opacity:0;stroke-dashoffset:22}33.34%{opacity:1;stroke-dashoffset:22}40.00%{opacity:1;stroke-dashoffset:-100}40.01%,100%{opacity:0;stroke-dashoffset:-100}}
+#hop-check{animation:hop-check 12.0s linear infinite}
+@keyframes glow-check{0%,40.00%{opacity:0}42.08%,47.92%{opacity:1}50.00%,100%{opacity:0}}
+#glow-check{animation:glow-check 12.0s linear infinite}
+@keyframes hop-review{0%,50.00%{opacity:0;stroke-dashoffset:22}50.01%{opacity:1;stroke-dashoffset:22}56.67%{opacity:1;stroke-dashoffset:-100}56.68%,100%{opacity:0;stroke-dashoffset:-100}}
+#hop-review{animation:hop-review 12.0s linear infinite}
+@keyframes glow-review{0%,56.67%{opacity:0}58.75%,64.58%{opacity:1}66.67%,100%{opacity:0}}
+#glow-review{animation:glow-review 12.0s linear infinite}
+@keyframes hop-approve{0%,66.67%{opacity:0;stroke-dashoffset:22}66.68%{opacity:1;stroke-dashoffset:22}73.33%{opacity:1;stroke-dashoffset:-100}73.34%,100%{opacity:0;stroke-dashoffset:-100}}
+#hop-approve{animation:hop-approve 12.0s linear infinite}
+@keyframes glow-approve{0%,73.33%{opacity:0}75.42%,81.25%{opacity:1}83.33%,100%{opacity:0}}
+#glow-approve{animation:glow-approve 12.0s linear infinite}
+@keyframes hop-deploy{0%,83.33%{opacity:0;stroke-dashoffset:22}83.34%{opacity:1;stroke-dashoffset:22}90.00%{opacity:1;stroke-dashoffset:-100}90.01%,100%{opacity:0;stroke-dashoffset:-100}}
+#hop-deploy{animation:hop-deploy 12.0s linear infinite}
+@keyframes glow-deploy{0%,90.00%{opacity:0}92.08%,97.92%{opacity:1}100%{opacity:0}}
+#glow-deploy{animation:glow-deploy 12.0s linear infinite}
+}
+</style>
+<g transform="matrix(1 0 0 1 0 0)">
+<rect class="lane" x="3.0" y="1.0" width="122.0" height="542.0" rx="6"/>
+<text class="strong" transform="matrix(1 0 0 1 64.0 26.0)" dy="0.00em" text-anchor="middle">Équipe</text>
+<rect class="lane" x="129.0" y="1.0" width="122.0" height="542.0" rx="6"/>
+<text class="gain" transform="matrix(1 0 0 1 190.0 26.0)" dy="0.00em" text-anchor="middle">Agents IA</text>
+<rect class="lane" x="255.0" y="1.0" width="122.0" height="542.0" rx="6"/>
+<text class="strong" transform="matrix(1 0 0 1 316.0 26.0)" dy="0.00em" text-anchor="middle">Pipeline CI</text>
+<path class="wire" d="M64.0 82.0C64.0 166.0 190.0 82.0 190.0 166.0"/>
+<path class="wire" d="M190.0 166.0C190.0 250.0 316.0 166.0 316.0 250.0"/>
+<path class="wire" d="M316.0 250.0C316.0 334.0 190.0 250.0 190.0 334.0"/>
+<path class="wire" d="M190.0 334.0C190.0 418.0 64.0 334.0 64.0 418.0"/>
+<path class="wire" d="M64.0 418.0C64.0 502.0 316.0 418.0 316.0 502.0"/>
+<rect class="panel" x="6.0" y="54.0" width="116.0" height="56.0" rx="6"/>
+<rect id="glow-design" class="glow" x="6.0" y="54.0" width="116.0" height="56.0" rx="6"/>
+<text class="body" transform="matrix(1 0 0 1 64.0 78.5)" dy="0.00em" text-anchor="middle">Concevoir</text>
+<text class="body" transform="matrix(1 0 0 1 64.0 78.5)" dy="1.30em" text-anchor="middle">l'architecture</text>
+<path id="hop-draft" class="hop" pathLength="100" d="M64.0 82.0C64.0 166.0 190.0 82.0 190.0 166.0"/>
+<rect class="panel" x="132.0" y="138.0" width="116.0" height="56.0" rx="6"/>
+<rect id="glow-draft" class="glow" x="132.0" y="138.0" width="116.0" height="56.0" rx="6"/>
+<text class="body" transform="matrix(1 0 0 1 190.0 162.5)" dy="0.00em" text-anchor="middle">Rédiger specs,</text>
+<text class="body" transform="matrix(1 0 0 1 190.0 162.5)" dy="1.30em" text-anchor="middle">code et tests</text>
+<path id="hop-check" class="hop" pathLength="100" d="M190.0 166.0C190.0 250.0 316.0 166.0 316.0 250.0"/>
+<rect class="panel" x="258.0" y="222.0" width="116.0" height="56.0" rx="6"/>
+<rect id="glow-check" class="glow" x="258.0" y="222.0" width="116.0" height="56.0" rx="6"/>
+<text class="body" transform="matrix(1 0 0 1 316.0 246.5)" dy="0.00em" text-anchor="middle">Vérifier</text>
+<text class="body" transform="matrix(1 0 0 1 316.0 246.5)" dy="1.30em" text-anchor="middle">le contrat API</text>
+<path id="hop-review" class="hop" pathLength="100" d="M316.0 250.0C316.0 334.0 190.0 250.0 190.0 334.0"/>
+<rect class="panel" x="132.0" y="306.0" width="116.0" height="56.0" rx="6"/>
+<rect id="glow-review" class="glow" x="132.0" y="306.0" width="116.0" height="56.0" rx="6"/>
+<text class="body" transform="matrix(1 0 0 1 190.0 330.5)" dy="0.00em" text-anchor="middle">Relire code</text>
+<text class="body" transform="matrix(1 0 0 1 190.0 330.5)" dy="1.30em" text-anchor="middle">et docs</text>
+<path id="hop-approve" class="hop" pathLength="100" d="M190.0 334.0C190.0 418.0 64.0 334.0 64.0 418.0"/>
+<rect class="panel" x="6.0" y="390.0" width="116.0" height="56.0" rx="6"/>
+<rect id="glow-approve" class="glow" x="6.0" y="390.0" width="116.0" height="56.0" rx="6"/>
+<text class="body" transform="matrix(1 0 0 1 64.0 414.5)" dy="0.00em" text-anchor="middle">Valider</text>
+<text class="body" transform="matrix(1 0 0 1 64.0 414.5)" dy="1.30em" text-anchor="middle">le changement</text>
+<path id="hop-deploy" class="hop" pathLength="100" d="M64.0 418.0C64.0 502.0 316.0 418.0 316.0 502.0"/>
+<rect class="panel" x="258.0" y="474.0" width="116.0" height="56.0" rx="6"/>
+<rect id="glow-deploy" class="glow" x="258.0" y="474.0" width="116.0" height="56.0" rx="6"/>
+<text class="body" transform="matrix(1 0 0 1 316.0 507.0)" dy="0.00em" text-anchor="middle">Déployer</text>
+</g>
+</svg>
