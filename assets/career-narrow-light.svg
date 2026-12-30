@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 756" width="380" height="756" role="img" aria-labelledby="t d">
+<title id="t">My career as growing skills</title>
+<desc id="d">2009–2014, INSAT, Engineering student: Led the student AI team. Gained: Algorithms, AI. 2014, Télécom SudParis, Computer vision intern: Indoor navigation with visual SLAM. Gained: Computer vision, C++. 2014–2015, TELNET, Java engineer: Interbank payment and clearing. Gained: Java EE, payments. 2015–2017, SunGard – FIS, Java and C++ engineer: Bravo Award for pre-trade risk. Gained: Critical systems. 2017, ViaMichelin, Back-end engineer: Vector map back-end. Gained: Docker, code analysis. 2017–2018, BRED, Senior engineer and coach: Fraud detection with ML. Gained: Applied ML, coaching. 2019–2021, ADP, Tech lead: Team about 5× more productive. Gained: Leading, release, QA. 2020, EFREI Paris, Professor: Taught advanced Java. Gained: Teaching. 2021, Finastra, Tech lead: OpenAPI-first build plugin. Gained: CQRS, API-first. 2021–2023, GRTgaz, Technical lead: AWS migration plan for ~20 apps. Gained: Cloud architecture. 2023–2025, TotalEnergies, Technical lead: AI to cut offshore emissions. Gained: Data and UX squad. 2025, GovStack, Senior engineer: E-signature for Djibouti. Gained: Cryptography. 2025, Tinubu, Interim tech lead: Insurance platform from scratch. Gained: Claude Code in a squad. Today, Mistral AI, Senior software and AI engineer: Multi-agent system in Java. Gained: Agents, RAG, on-premise AI.</desc>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif;font-size:12px;fill:#59636e}
+.band{stroke:#ffffff;stroke-width:1.5}
+#veil{fill:#ffffff;opacity:0}
+.node{fill:#ffffff;stroke:#1f2328;stroke-width:2}
+.head{fill:#b93815;stroke:#ffffff;stroke-width:3}
+.tick{stroke:#aeb7c0}
+.span{stroke:#aeb7c0;stroke-width:3;stroke-linecap:round}
+.skill{font-size:14px;font-weight:600;fill:#1f2328}
+.chapter{font-size:14px;font-weight:600;fill:#1f2328}
+.big{font-size:26px;font-weight:700;fill:#1f2328}
+.role{font-size:14px}
+.did{font-size:18px;fill:#1f2328}
+.gain{font-size:14px;font-weight:600}
+.accent{fill:#b93815}
+.caption{opacity:0}
+#result{opacity:1}
+@media (prefers-reduced-motion:no-preference){
+@keyframes p0{0%{fill:#59636e}0.80%,6.12%{fill:#b93815}6.38%,100%{fill:#59636e}}
+#p0{animation:p0 37.6s linear infinite}
+@keyframes c0{0%{opacity:0}0.66%,5.98%{opacity:1}6.38%,100%{opacity:0}}
+#c0{animation:c0 37.6s linear infinite}
+@keyframes p1{0%,6.38%{fill:#59636e}7.18%,12.50%{fill:#b93815}12.77%,100%{fill:#59636e}}
+#p1{animation:p1 37.6s linear infinite}
+@keyframes c1{0%,6.38%{opacity:0}7.05%,12.37%{opacity:1}12.77%,100%{opacity:0}}
+#c1{animation:c1 37.6s linear infinite}
+@keyframes p2{0%,12.77%{fill:#59636e}13.56%,18.88%{fill:#b93815}19.15%,100%{fill:#59636e}}
+#p2{animation:p2 37.6s linear infinite}
+@keyframes c2{0%,12.77%{opacity:0}13.43%,18.75%{opacity:1}19.15%,100%{opacity:0}}
+#c2{animation:c2 37.6s linear infinite}
+@keyframes p3{0%,19.15%{fill:#59636e}19.95%,25.27%{fill:#b93815}25.53%,100%{fill:#59636e}}
+#p3{animation:p3 37.6s linear infinite}
+@keyframes c3{0%,19.15%{opacity:0}19.81%,25.13%{opacity:1}25.53%,100%{opacity:0}}
+#c3{animation:c3 37.6s linear infinite}
+@keyframes p4{0%,25.53%{fill:#59636e}26.33%,31.65%{fill:#b93815}31.91%,100%{fill:#59636e}}
+#p4{animation:p4 37.6s linear infinite}
+@keyframes c4{0%,25.53%{opacity:0}26.20%,31.52%{opacity:1}31.91%,100%{opacity:0}}
+#c4{animation:c4 37.6s linear infinite}
+@keyframes p5{0%,31.91%{fill:#59636e}32.71%,38.03%{fill:#b93815}38.30%,100%{fill:#59636e}}
+#p5{animation:p5 37.6s linear infinite}
+@keyframes c5{0%,31.91%{opacity:0}32.58%,37.90%{opacity:1}38.30%,100%{opacity:0}}
+#c5{animation:c5 37.6s linear infinite}
+@keyframes p6{0%,38.30%{fill:#59636e}39.10%,44.41%{fill:#b93815}44.68%,100%{fill:#59636e}}
+#p6{animation:p6 37.6s linear infinite}
+@keyframes c6{0%,38.30%{opacity:0}38.96%,44.28%{opacity:1}44.68%,100%{opacity:0}}
+#c6{animation:c6 37.6s linear infinite}
+@keyframes p7{0%,44.68%{fill:#59636e}45.48%,50.80%{fill:#b93815}51.06%,100%{fill:#59636e}}
+#p7{animation:p7 37.6s linear infinite}
+@keyframes c7{0%,44.68%{opacity:0}45.35%,50.66%{opacity:1}51.06%,100%{opacity:0}}
+#c7{animation:c7 37.6s linear infinite}
+@keyframes p8{0%,51.06%{fill:#59636e}51.86%,57.18%{fill:#b93815}57.45%,100%{fill:#59636e}}
+#p8{animation:p8 37.6s linear infinite}
+@keyframes c8{0%,51.06%{opacity:0}51.73%,57.05%{opacity:1}57.45%,100%{opacity:0}}
+#c8{animation:c8 37.6s linear infinite}
+@keyframes p9{0%,57.45%{fill:#59636e}58.24%,63.56%{fill:#b93815}63.83%,100%{fill:#59636e}}
+#p9{animation:p9 37.6s linear infinite}
+@keyframes c9{0%,57.45%{opacity:0}58.11%,63.43%{opacity:1}63.83%,100%{opacity:0}}
+#c9{animation:c9 37.6s linear infinite}
+@keyframes p10{0%,63.83%{fill:#59636e}64.63%,69.95%{fill:#b93815}70.21%,100%{fill:#59636e}}
+#p10{animation:p10 37.6s linear infinite}
+@keyframes c10{0%,63.83%{opacity:0}64.49%,69.81%{opacity:1}70.21%,100%{opacity:0}}
+#c10{animation:c10 37.6s linear infinite}
+@keyframes p11{0%,70.21%{fill:#59636e}71.01%,76.33%{fill:#b93815}76.60%,100%{fill:#59636e}}
+#p11{animation:p11 37.6s linear infinite}
+@keyframes c11{0%,70.21%{opacity:0}70.88%,76.20%{opacity:1}76.60%,100%{opacity:0}}
+#c11{animation:c11 37.6s linear infinite}
+@keyframes p12{0%,76.60%{fill:#59636e}77.39%,82.71%{fill:#b93815}82.98%,100%{fill:#59636e}}
+#p12{animation:p12 37.6s linear infinite}
+@keyframes c12{0%,76.60%{opacity:0}77.26%,82.58%{opacity:1}82.98%,100%{opacity:0}}
+#c12{animation:c12 37.6s linear infinite}
+@keyframes p13{0%,82.98%{fill:#59636e}83.78%,89.10%{fill:#b93815}89.36%,100%{fill:#59636e}}
+#p13{animation:p13 37.6s linear infinite}
+@keyframes c13{0%,82.98%{opacity:0}83.64%,88.96%{opacity:1}89.36%,100%{opacity:0}}
+#c13{animation:c13 37.6s linear infinite}
+@keyframes result{0%,89.36%{opacity:0}90.03%,99.60%{opacity:1}100%{opacity:0}}
+#result{animation:result 37.6s linear infinite}
+@keyframes px{0%{transform:translateX(118.0px)}2.39%,6.38%{transform:translateX(127.6px)}8.78%,12.77%{transform:translateX(137.2px)}15.16%,19.15%{transform:translateX(146.8px)}21.54%,25.53%{transform:translateX(156.4px)}27.93%,31.91%{transform:translateX(175.6px)}34.31%,38.30%{transform:translateX(204.4px)}40.69%,44.68%{transform:translateX(223.6px)}47.07%,51.06%{transform:translateX(233.2px)}53.46%,57.45%{transform:translateX(252.4px)}59.84%,63.83%{transform:translateX(271.6px)}66.22%,70.21%{transform:translateX(310.0px)}72.61%,76.60%{transform:translateX(319.6px)}78.99%,82.98%{transform:translateX(348.4px)}85.37%,89.36%{transform:translateX(367.6px)}91.76%,100.00%{transform:translateX(367.6px)}}
+@keyframes py{0%{transform:translateY(118.0px)}2.39%,6.38%{transform:translateY(144.0px)}8.78%,12.77%{transform:translateY(180.0px)}15.16%,19.15%{transform:translateY(216.0px)}21.54%,25.53%{transform:translateY(252.0px)}27.93%,31.91%{transform:translateY(288.0px)}34.31%,38.30%{transform:translateY(324.0px)}40.69%,44.68%{transform:translateY(360.0px)}47.07%,51.06%{transform:translateY(396.0px)}53.46%,57.45%{transform:translateY(432.0px)}59.84%,63.83%{transform:translateY(468.0px)}66.22%,70.21%{transform:translateY(504.0px)}72.61%,76.60%{transform:translateY(540.0px)}78.99%,82.98%{transform:translateY(576.0px)}85.37%,89.36%{transform:translateY(612.0px)}91.76%,100.00%{transform:translateY(640.0px)}}
+@keyframes veil{0%{transform:scaleY(1.0000)}2.39%,6.38%{transform:scaleY(0.9502)}8.78%,12.77%{transform:scaleY(0.8812)}15.16%,19.15%{transform:scaleY(0.8123)}21.54%,25.53%{transform:scaleY(0.7433)}27.93%,31.91%{transform:scaleY(0.6743)}34.31%,38.30%{transform:scaleY(0.6054)}40.69%,44.68%{transform:scaleY(0.5364)}47.07%,51.06%{transform:scaleY(0.4674)}53.46%,57.45%{transform:scaleY(0.3985)}59.84%,63.83%{transform:scaleY(0.3295)}66.22%,70.21%{transform:scaleY(0.2605)}72.61%,76.60%{transform:scaleY(0.1916)}78.99%,82.98%{transform:scaleY(0.1226)}85.37%,89.36%{transform:scaleY(0.0536)}91.76%,100.00%{transform:scaleY(0.0000)}}
+#px{animation:px 37.6s cubic-bezier(.5,0,.5,1) infinite}
+#py{animation:py 37.6s linear infinite}
+#veil{opacity:.8;transform-origin:0 641.0px}
+#veil{animation:veil 37.6s linear infinite}
+}
+</style>
+<path fill="#c9d3dc" class="band" d="M118.0 118.0C118.0 131.0 118.0 131.0 118.0 144.0C118.0 162.0 118.0 162.0 118.0 180.0C118.0 198.0 118.0 198.0 118.0 216.0C118.0 234.0 118.0 234.0 118.0 252.0C118.0 270.0 118.0 270.0 118.0 288.0C118.0 306.0 118.0 306.0 118.0 324.0C118.0 342.0 118.0 342.0 118.0 360.0C118.0 378.0 118.0 378.0 118.0 396.0C118.0 414.0 118.0 414.0 118.0 432.0C118.0 450.0 118.0 450.0 118.0 468.0C118.0 486.0 118.0 486.0 118.0 504.0C118.0 522.0 118.0 522.0 118.0 540.0C118.0 558.0 118.0 558.0 118.0 576.0C118.0 594.0 118.0 594.0 118.0 612.0L118.0 640.0L137.2 640.0L137.2 612.0C137.2 594.0 137.2 594.0 137.2 576.0C137.2 558.0 137.2 558.0 137.2 540.0C137.2 522.0 137.2 522.0 137.2 504.0C137.2 486.0 137.2 486.0 137.2 468.0C137.2 450.0 137.2 450.0 137.2 432.0C137.2 414.0 137.2 414.0 137.2 396.0C137.2 378.0 137.2 378.0 137.2 360.0C137.2 342.0 137.2 342.0 137.2 324.0C137.2 306.0 137.2 306.0 137.2 288.0C137.2 270.0 137.2 270.0 137.2 252.0C137.2 234.0 137.2 234.0 137.2 216.0C137.2 198.0 137.2 198.0 137.2 180.0C137.2 162.0 127.6 162.0 127.6 144.0C127.6 131.0 118.0 131.0 118.0 118.0Z"/>
+<path fill="#a3b8c9" class="band" d="M118.0 118.0C118.0 131.0 127.6 131.0 127.6 144.0C127.6 162.0 137.2 162.0 137.2 180.0C137.2 198.0 137.2 198.0 137.2 216.0C137.2 234.0 137.2 234.0 137.2 252.0C137.2 270.0 137.2 270.0 137.2 288.0C137.2 306.0 137.2 306.0 137.2 324.0C137.2 342.0 137.2 342.0 137.2 360.0C137.2 378.0 137.2 378.0 137.2 396.0C137.2 414.0 137.2 414.0 137.2 432.0C137.2 450.0 137.2 450.0 137.2 468.0C137.2 486.0 137.2 486.0 137.2 504.0C137.2 522.0 137.2 522.0 137.2 540.0C137.2 558.0 137.2 558.0 137.2 576.0C137.2 594.0 137.2 594.0 137.2 612.0L137.2 640.0L185.2 640.0L185.2 612.0C185.2 594.0 185.2 594.0 185.2 576.0C185.2 558.0 185.2 558.0 185.2 540.0C185.2 522.0 175.6 522.0 175.6 504.0C175.6 486.0 175.6 486.0 175.6 468.0C175.6 450.0 175.6 450.0 175.6 432.0C175.6 414.0 175.6 414.0 175.6 396.0C175.6 378.0 175.6 378.0 175.6 360.0C175.6 342.0 175.6 342.0 175.6 324.0C175.6 306.0 166.0 306.0 166.0 288.0C166.0 270.0 156.4 270.0 156.4 252.0C156.4 234.0 146.8 234.0 146.8 216.0C146.8 198.0 137.2 198.0 137.2 180.0C137.2 162.0 127.6 162.0 127.6 144.0C127.6 131.0 118.0 131.0 118.0 118.0Z"/>
+<path fill="#7898ae" class="band" d="M118.0 118.0C118.0 131.0 127.6 131.0 127.6 144.0C127.6 162.0 137.2 162.0 137.2 180.0C137.2 198.0 146.8 198.0 146.8 216.0C146.8 234.0 156.4 234.0 156.4 252.0C156.4 270.0 166.0 270.0 166.0 288.0C166.0 306.0 175.6 306.0 175.6 324.0C175.6 342.0 175.6 342.0 175.6 360.0C175.6 378.0 175.6 378.0 175.6 396.0C175.6 414.0 175.6 414.0 175.6 432.0C175.6 450.0 175.6 450.0 175.6 468.0C175.6 486.0 175.6 486.0 175.6 504.0C175.6 522.0 185.2 522.0 185.2 540.0C185.2 558.0 185.2 558.0 185.2 576.0C185.2 594.0 185.2 594.0 185.2 612.0L185.2 640.0L223.6 640.0L223.6 612.0C223.6 594.0 223.6 594.0 223.6 576.0C223.6 558.0 223.6 558.0 223.6 540.0C223.6 522.0 214.0 522.0 214.0 504.0C214.0 486.0 204.4 486.0 204.4 468.0C204.4 450.0 204.4 450.0 204.4 432.0C204.4 414.0 194.8 414.0 194.8 396.0C194.8 378.0 194.8 378.0 194.8 360.0C194.8 342.0 185.2 342.0 185.2 324.0C185.2 306.0 175.6 306.0 175.6 288.0C175.6 270.0 156.4 270.0 156.4 252.0C156.4 234.0 146.8 234.0 146.8 216.0C146.8 198.0 137.2 198.0 137.2 180.0C137.2 162.0 127.6 162.0 127.6 144.0C127.6 131.0 118.0 131.0 118.0 118.0Z"/>
+<path fill="#4b7590" class="band" d="M118.0 118.0C118.0 131.0 127.6 131.0 127.6 144.0C127.6 162.0 137.2 162.0 137.2 180.0C137.2 198.0 146.8 198.0 146.8 216.0C146.8 234.0 156.4 234.0 156.4 252.0C156.4 270.0 175.6 270.0 175.6 288.0C175.6 306.0 185.2 306.0 185.2 324.0C185.2 342.0 194.8 342.0 194.8 360.0C194.8 378.0 194.8 378.0 194.8 396.0C194.8 414.0 204.4 414.0 204.4 432.0C204.4 450.0 204.4 450.0 204.4 468.0C204.4 486.0 214.0 486.0 214.0 504.0C214.0 522.0 223.6 522.0 223.6 540.0C223.6 558.0 223.6 558.0 223.6 576.0C223.6 594.0 223.6 594.0 223.6 612.0L223.6 640.0L271.6 640.0L271.6 612.0C271.6 594.0 262.0 594.0 262.0 576.0C262.0 558.0 252.4 558.0 252.4 540.0C252.4 522.0 242.8 522.0 242.8 504.0C242.8 486.0 223.6 486.0 223.6 468.0C223.6 450.0 214.0 450.0 214.0 432.0C214.0 414.0 194.8 414.0 194.8 396.0C194.8 378.0 194.8 378.0 194.8 360.0C194.8 342.0 185.2 342.0 185.2 324.0C185.2 306.0 175.6 306.0 175.6 288.0C175.6 270.0 156.4 270.0 156.4 252.0C156.4 234.0 146.8 234.0 146.8 216.0C146.8 198.0 137.2 198.0 137.2 180.0C137.2 162.0 127.6 162.0 127.6 144.0C127.6 131.0 118.0 131.0 118.0 118.0Z"/>
+<path fill="#e39b78" class="band" d="M118.0 118.0C118.0 131.0 127.6 131.0 127.6 144.0C127.6 162.0 137.2 162.0 137.2 180.0C137.2 198.0 146.8 198.0 146.8 216.0C146.8 234.0 156.4 234.0 156.4 252.0C156.4 270.0 175.6 270.0 175.6 288.0C175.6 306.0 185.2 306.0 185.2 324.0C185.2 342.0 194.8 342.0 194.8 360.0C194.8 378.0 194.8 378.0 194.8 396.0C194.8 414.0 214.0 414.0 214.0 432.0C214.0 450.0 223.6 450.0 223.6 468.0C223.6 486.0 242.8 486.0 242.8 504.0C242.8 522.0 252.4 522.0 252.4 540.0C252.4 558.0 262.0 558.0 262.0 576.0C262.0 594.0 271.6 594.0 271.6 612.0L271.6 640.0L329.2 640.0L329.2 612.0C329.2 594.0 319.6 594.0 319.6 576.0C319.6 558.0 300.4 558.0 300.4 540.0C300.4 522.0 290.8 522.0 290.8 504.0C290.8 486.0 262.0 486.0 262.0 468.0C262.0 450.0 242.8 450.0 242.8 432.0C242.8 414.0 223.6 414.0 223.6 396.0C223.6 378.0 214.0 378.0 214.0 360.0C214.0 342.0 194.8 342.0 194.8 324.0C194.8 306.0 175.6 306.0 175.6 288.0C175.6 270.0 156.4 270.0 156.4 252.0C156.4 234.0 146.8 234.0 146.8 216.0C146.8 198.0 137.2 198.0 137.2 180.0C137.2 162.0 127.6 162.0 127.6 144.0C127.6 131.0 118.0 131.0 118.0 118.0Z"/>
+<path fill="#b93815" class="band" d="M118.0 118.0C118.0 131.0 127.6 131.0 127.6 144.0C127.6 162.0 137.2 162.0 137.2 180.0C137.2 198.0 146.8 198.0 146.8 216.0C146.8 234.0 156.4 234.0 156.4 252.0C156.4 270.0 175.6 270.0 175.6 288.0C175.6 306.0 194.8 306.0 194.8 324.0C194.8 342.0 214.0 342.0 214.0 360.0C214.0 378.0 223.6 378.0 223.6 396.0C223.6 414.0 242.8 414.0 242.8 432.0C242.8 450.0 262.0 450.0 262.0 468.0C262.0 486.0 290.8 486.0 290.8 504.0C290.8 522.0 300.4 522.0 300.4 540.0C300.4 558.0 319.6 558.0 319.6 576.0C319.6 594.0 329.2 594.0 329.2 612.0L329.2 640.0L367.6 640.0L367.6 612.0C367.6 594.0 348.4 594.0 348.4 576.0C348.4 558.0 319.6 558.0 319.6 540.0C319.6 522.0 310.0 522.0 310.0 504.0C310.0 486.0 271.6 486.0 271.6 468.0C271.6 450.0 252.4 450.0 252.4 432.0C252.4 414.0 233.2 414.0 233.2 396.0C233.2 378.0 223.6 378.0 223.6 360.0C223.6 342.0 204.4 342.0 204.4 324.0C204.4 306.0 175.6 306.0 175.6 288.0C175.6 270.0 156.4 270.0 156.4 252.0C156.4 234.0 146.8 234.0 146.8 216.0C146.8 198.0 137.2 198.0 137.2 180.0C137.2 162.0 127.6 162.0 127.6 144.0C127.6 131.0 118.0 131.0 118.0 118.0Z"/>
+<rect id="veil" x="118.0" y="118.0" width="268.8" height="523.0"/>
+<rect x="16.0" y="667.0" width="16" height="16" rx="4" fill="#c9d3dc"/><text class="skill" x="42.0" y="680.0">Science</text>
+<rect x="202.0" y="667.0" width="16" height="16" rx="4" fill="#a3b8c9"/><text class="skill" x="228.0" y="680.0">Engineering</text>
+<rect x="16.0" y="697.0" width="16" height="16" rx="4" fill="#7898ae"/><text class="skill" x="42.0" y="710.0">Quality</text>
+<rect x="202.0" y="697.0" width="16" height="16" rx="4" fill="#4b7590"/><text class="skill" x="228.0" y="710.0">Architecture</text>
+<rect x="16.0" y="727.0" width="16" height="16" rx="4" fill="#e39b78"/><text class="skill" x="42.0" y="740.0">Leadership</text>
+<rect x="202.0" y="727.0" width="16" height="16" rx="4" fill="#b93815"/><text class="skill" x="228.0" y="740.0">AI engineering</text>
+<circle class="node" cx="127.6" cy="144.0" r="4"/>
+<text id="p0" class="place" x="110.0" y="148.0" text-anchor="end">INSAT</text>
+<g id="c0" class="caption"><text class="big" x="4" y="28">INSAT</text><text class="role" x="4" y="49">Engineering student, 2009–2014</text><text class="did" x="4" y="75">Led the student AI team</text><text class="gain accent" x="4" y="97">+ Algorithms, AI</text></g>
+<circle class="node" cx="137.2" cy="180.0" r="4"/>
+<text id="p1" class="place" x="110.0" y="184.0" text-anchor="end">Télécom SudParis</text>
+<g id="c1" class="caption"><text class="big" x="4" y="28">Télécom SudParis</text><text class="role" x="4" y="49">Computer vision intern, 2014</text><text class="did" x="4" y="75">Indoor navigation with visual SLAM</text><text class="gain accent" x="4" y="97">+ Computer vision, C++</text></g>
+<circle class="node" cx="146.8" cy="216.0" r="4"/>
+<text id="p2" class="place" x="110.0" y="220.0" text-anchor="end">TELNET</text>
+<g id="c2" class="caption"><text class="big" x="4" y="28">TELNET</text><text class="role" x="4" y="49">Java engineer, 2014–2015</text><text class="did" x="4" y="75">Interbank payment and clearing</text><text class="gain accent" x="4" y="97">+ Java EE, payments</text></g>
+<circle class="node" cx="156.4" cy="252.0" r="4"/>
+<text id="p3" class="place" x="110.0" y="256.0" text-anchor="end">SunGard – FIS</text>
+<g id="c3" class="caption"><text class="big" x="4" y="28">SunGard – FIS</text><text class="role" x="4" y="49">Java and C++ engineer, 2015–2017</text><text class="did" x="4" y="75">Bravo Award for pre-trade risk</text><text class="gain accent" x="4" y="97">+ Critical systems</text></g>
+<circle class="node" cx="175.6" cy="288.0" r="4"/>
+<text id="p4" class="place" x="110.0" y="292.0" text-anchor="end">ViaMichelin</text>
+<g id="c4" class="caption"><text class="big" x="4" y="28">ViaMichelin</text><text class="role" x="4" y="49">Back-end engineer, 2017</text><text class="did" x="4" y="75">Vector map back-end</text><text class="gain accent" x="4" y="97">+ Docker, code analysis</text></g>
+<circle class="node" cx="204.4" cy="324.0" r="4"/>
+<text id="p5" class="place" x="110.0" y="328.0" text-anchor="end">BRED</text>
+<g id="c5" class="caption"><text class="big" x="4" y="28">BRED</text><text class="role" x="4" y="49">Senior engineer and coach, 2017–2018</text><text class="did" x="4" y="75">Fraud detection with ML</text><text class="gain accent" x="4" y="97">+ Applied ML, coaching</text></g>
+<circle class="node" cx="223.6" cy="360.0" r="4"/>
+<text id="p6" class="place" x="110.0" y="364.0" text-anchor="end">ADP</text>
+<g id="c6" class="caption"><text class="big" x="4" y="28">ADP</text><text class="role" x="4" y="49">Tech lead, 2019–2021</text><text class="did" x="4" y="75">Team about 5× more productive</text><text class="gain accent" x="4" y="97">+ Leading, release, QA</text></g>
+<circle class="node" cx="233.2" cy="396.0" r="4"/>
+<text id="p7" class="place" x="110.0" y="400.0" text-anchor="end">EFREI Paris</text>
+<g id="c7" class="caption"><text class="big" x="4" y="28">EFREI Paris</text><text class="role" x="4" y="49">Professor, 2020</text><text class="did" x="4" y="75">Taught advanced Java</text><text class="gain accent" x="4" y="97">+ Teaching</text></g>
+<circle class="node" cx="252.4" cy="432.0" r="4"/>
+<text id="p8" class="place" x="110.0" y="436.0" text-anchor="end">Finastra</text>
+<g id="c8" class="caption"><text class="big" x="4" y="28">Finastra</text><text class="role" x="4" y="49">Tech lead, 2021</text><text class="did" x="4" y="75">OpenAPI-first build plugin</text><text class="gain accent" x="4" y="97">+ CQRS, API-first</text></g>
+<circle class="node" cx="271.6" cy="468.0" r="4"/>
+<text id="p9" class="place" x="110.0" y="472.0" text-anchor="end">GRTgaz</text>
+<g id="c9" class="caption"><text class="big" x="4" y="28">GRTgaz</text><text class="role" x="4" y="49">Technical lead, 2021–2023</text><text class="did" x="4" y="75">AWS migration plan for ~20 apps</text><text class="gain accent" x="4" y="97">+ Cloud architecture</text></g>
+<circle class="node" cx="310.0" cy="504.0" r="4"/>
+<text id="p10" class="place" x="110.0" y="508.0" text-anchor="end">TotalEnergies</text>
+<g id="c10" class="caption"><text class="big" x="4" y="28">TotalEnergies</text><text class="role" x="4" y="49">Technical lead, 2023–2025</text><text class="did" x="4" y="75">AI to cut offshore emissions</text><text class="gain accent" x="4" y="97">+ Data and UX squad</text></g>
+<circle class="node" cx="319.6" cy="540.0" r="4"/>
+<text id="p11" class="place" x="110.0" y="544.0" text-anchor="end">GovStack</text>
+<g id="c11" class="caption"><text class="big" x="4" y="28">GovStack</text><text class="role" x="4" y="49">Senior engineer, 2025</text><text class="did" x="4" y="75">E-signature for Djibouti</text><text class="gain accent" x="4" y="97">+ Cryptography</text></g>
+<circle class="node" cx="348.4" cy="576.0" r="4"/>
+<text id="p12" class="place" x="110.0" y="580.0" text-anchor="end">Tinubu</text>
+<g id="c12" class="caption"><text class="big" x="4" y="28">Tinubu</text><text class="role" x="4" y="49">Interim tech lead, 2025</text><text class="did" x="4" y="75">Insurance platform from scratch</text><text class="gain accent" x="4" y="97">+ Claude Code in a squad</text></g>
+<circle class="node" cx="367.6" cy="612.0" r="4"/>
+<text id="p13" class="place" x="110.0" y="616.0" text-anchor="end">Mistral AI</text>
+<g id="c13" class="caption"><text class="big" x="4" y="28">Mistral AI</text><text class="role" x="4" y="49">Senior software and AI engineer, Today</text><text class="did" x="4" y="75">Multi-agent system in Java</text><text class="gain accent" x="4" y="97">+ Agents, RAG, on-premise AI</text></g>
+<g id="result" class="caption"><text class="big" x="4" y="28">Technical lead,</text><text class="big accent" x="4" y="60">augmented by AI</text></g>
+<g id="px" style="transform:translateX(367.6px)"><g id="py" style="transform:translateY(640.0px)"><circle class="head" r="8"/></g></g>
+</svg>
